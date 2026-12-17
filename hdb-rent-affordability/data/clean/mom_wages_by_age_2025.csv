@@ -1,0 +1,1253 @@
+ssoc,occupation,major_group,basic_wage,gross_wage,age_band
+12112,Administration manager,Managers,5027.0,5073.0,25-29
+12221,Advertising/Public relations manager,Managers,5029.0,5100.0,25-29
+12113,Audit manager,Managers,6750.0,6765.0,25-29
+12111,Budgeting/Financial accounting manager,Managers,6779.0,6779.0,25-29
+12212,Business development manager,Managers,5213.0,5300.0,25-29
+11202,Company director,Managers,6265.0,6494.0,25-29
+13230,Construction manager,Managers,3245.0,3250.0,25-29
+12241,Customer service manager,Managers,5858.0,5900.0,25-29
+13461,Financial services manager,Managers,6801.0,6801.0,25-29
+14123,Food and beverage operations manager,Managers,2939.0,3100.0,25-29
+13304,ICT service manager,Managers,6880.0,6960.0,25-29
+11201,Managing director/Chief executive officer,Managers,4950.0,5202.0,25-29
+13210,Manufacturing manager,Managers,3466.0,3762.0,25-29
+12222,Marketing manager,Managers,6500.0,6699.0,25-29
+12121,Personnel/Human resource manager,Managers,5300.0,5357.0,25-29
+14121,Restaurant manager,Managers,3260.0,3400.0,25-29
+14201,Retail manager,Managers,3868.0,4029.0,25-29
+12211,Sales manager,Managers,4904.0,5000.0,25-29
+13241,Supply and distribution/Logistics/Warehousing manager,Managers,4536.0,4640.0,25-29
+13291,Technical/Engineering services manager (excluding transport),Managers,5414.0,5571.0,25-29
+13243,Transport/Technical operations manager (excluding port and shipping operations),Managers,4097.0,4371.0,25-29
+24111,Accountant (excluding tax accountant),Professionals,4847.0,4977.0,25-29
+21213,Actuary,Professionals,6024.0,6085.0,25-29
+26111,Advocate/Solicitor (practising),Professionals,7500.0,8800.0,25-29
+21471,Aeronautical engineer,Professionals,4715.0,4725.0,25-29
+21443,Air-conditioning/Refrigeration engineer,Professionals,4827.0,4937.0,25-29
+25141,Applications/Systems programmer,Professionals,4733.0,4800.0,25-29
+25143,Artificial intelligence/Machine learning engineer,Professionals,8068.0,8970.0,25-29
+24112,Auditor (accounting),Professionals,5600.0,5600.0,25-29
+21311,Biologist,Professionals,4585.0,5704.0,25-29
+21610,Building architect,Professionals,4800.0,4833.0,25-29
+21422,Building construction engineer,Professionals,4182.0,4385.0,25-29
+24212,Business consultant,Professionals,5700.0,5737.0,25-29
+24213,Business/Financial project management professional,Professionals,4618.0,4668.0,25-29
+21451,Chemical engineer (excluding petroleum and petrochemical),Professionals,4263.0,4742.0,25-29
+21130,Chemist,Professionals,3999.0,4303.0,25-29
+21421,Civil engineer,Professionals,4700.0,4775.0,25-29
+25231,Cloud specialist,Professionals,6295.0,6380.0,25-29
+21721,Commercial airline pilot,Professionals,2800.0,2800.0,25-29
+24132,Compliance officer/Risk analyst (financial),Professionals,5733.0,5830.0,25-29
+21522,Computer engineer,Professionals,4794.0,4905.0,25-29
+26413,Content writer,Professionals,4045.0,4100.0,25-29
+24311,Creative advertising professional,Professionals,4150.0,4150.0,25-29
+25241,Cyber risk specialist,Professionals,6513.0,6929.0,25-29
+25291,Data centre engineer,Professionals,5690.0,5798.0,25-29
+21222,Data scientist,Professionals,6879.0,7000.0,25-29
+25125,DevOps engineer,Professionals,5941.0,6052.0,25-29
+22693,Diagnostic radiographer,Professionals,4737.0,4811.0,25-29
+24314,Digital marketing professional,Professionals,4800.0,4846.0,25-29
+26422,Editor (news/periodicals),Professionals,4626.0,4700.0,25-29
+21511,Electrical engineer,Professionals,4400.0,4726.0,25-29
+21521,Electronics engineer,Professionals,4456.0,5377.0,25-29
+24131,Financial analyst,Professionals,5957.0,6000.0,25-29
+24121,Financial/Investment adviser,Professionals,4593.0,5000.0,25-29
+24133,Fund/Portfolio manager,Professionals,6200.0,6200.0,25-29
+22110,General practitioner/Physician,Professionals,6705.0,6707.0,25-29
+21661,Graphic designer,Professionals,3732.0,3875.0,25-29
+24231,Human resource consultant (excluding executive search consultant),Professionals,4972.0,5205.0,25-29
+25112,ICT business process consultant/Business analyst,Professionals,5219.0,5416.0,25-29
+25151,ICT quality assurance specialist,Professionals,5160.0,5160.0,25-29
+24333,ICT sales and services professional,Professionals,7260.0,7331.0,25-29
+21493,Industrial safety engineer,Professionals,3843.0,4000.0,25-29
+26112,"In-house legal counsel (excluding judiciary, ministries and statutory boards)",Professionals,5800.0,5834.0,25-29
+25124,Interaction designer,Professionals,5830.0,5830.0,25-29
+22124,Internal medicine physician,Professionals,7069.0,7069.0,25-29
+25232,IT infrastructure specialist,Professionals,4751.0,4908.0,25-29
+26421,Journalist,Professionals,5148.0,5150.0,25-29
+24211,Management consultant,Professionals,6182.0,6400.0,25-29
+21411,Manufacturing engineer,Professionals,4537.0,4580.0,25-29
+21473,Marine engineer,Professionals,4827.0,4900.0,25-29
+24312,Market research professional,Professionals,5656.0,5691.0,25-29
+21492,Materials engineer,Professionals,5207.0,5207.0,25-29
+21441,Mechanical engineer,Professionals,4200.0,4417.0,25-29
+26622,Medical social worker,Professionals,4381.0,4381.0,25-29
+26361,Minister of religion,Professionals,3120.0,3120.0,25-29
+21662,Multimedia designer/artist/animator,Professionals,4385.0,4500.0,25-29
+25220,Network/Server/Applications/Computer systems administrator,Professionals,3944.0,4013.0,25-29
+22680,Occupational therapist,Professionals,4329.0,4330.0,25-29
+21212,Operations research analyst,Professionals,6788.0,7041.0,25-29
+24233,Personnel/Human resource officer,Professionals,3867.0,3920.0,25-29
+22621,Pharmacist (patient care),Professionals,4770.0,4807.0,25-29
+22640,Physiotherapist,Professionals,4465.0,4578.0,25-29
+21415,Process engineer,Professionals,4486.0,4585.0,25-29
+26541,Producer (stage/film/television/commercial/video/radio),Professionals,4500.0,4500.0,25-29
+21632,Product/Industrial designer,Professionals,6050.0,6050.0,25-29
+21412,Production engineer,Professionals,4128.0,4128.0,25-29
+24320,Public relations/Corporate communications professional,Professionals,4200.0,4285.0,25-29
+21414,Quality control/assurance engineer,Professionals,4470.0,4500.0,25-29
+21494,Quantity surveyor,Professionals,3883.0,4000.0,25-29
+22694,Radiation therapist,Professionals,4503.0,4525.0,25-29
+22200,Registered nurse and related nursing professional (excluding enrolled nurse),Professionals,4142.0,4340.0,25-29
+24291,Research officer (non-statistical),Professionals,4868.0,4868.0,25-29
+26621,Social worker (general),Professionals,4189.0,4200.0,25-29
+25121,Software developer,Professionals,6369.0,6400.0,25-29
+22662,Speech therapist,Professionals,4226.0,4232.0,25-29
+21231,Statistical officer/Data analyst,Professionals,5749.0,5833.0,25-29
+25111,Systems designer/analyst,Professionals,5479.0,5540.0,25-29
+24113,Tax accountant,Professionals,6000.0,6100.0,25-29
+24331,Technical sales professional,Professionals,4164.0,4579.0,25-29
+23300,Technical/Vocational/Commercial education institute teacher/trainer,Professionals,3920.0,3931.0,25-29
+24240,Training/Staff development professional,Professionals,6495.0,6614.0,25-29
+25122,Web/Mobile applications developer,Professionals,5450.0,5450.0,25-29
+31211,Aeronautical engineering technician,Associate Professionals And Technicians,4417.0,4484.0,25-29
+33222,After sales adviser/Client account service executive,Associate Professionals And Technicians,4000.0,4061.0,25-29
+31152,Air-conditioning/Refrigeration engineering technician,Associate Professionals And Technicians,3383.0,3576.0,25-29
+33152,Assessor,Associate Professionals And Technicians,4247.0,4265.0,25-29
+33131,Assistant accountant,Associate Professionals And Technicians,4000.0,4030.0,25-29
+31006,Assistant manufacturing engineer,Associate Professionals And Technicians,2779.0,3099.0,25-29
+31004,Assistant mechanical engineer,Associate Professionals And Technicians,3485.0,3824.0,25-29
+33132,Audit associate professional,Associate Professionals And Technicians,5600.0,5600.0,25-29
+33221,Business development executive,Associate Professionals And Technicians,4626.0,4800.0,25-29
+33231,Buyer,Associate Professionals And Technicians,3554.0,3723.0,25-29
+34341,Chef (excluding pastry chef),Associate Professionals And Technicians,2943.0,3181.0,25-29
+31161,"Chemical engineering technician (excluding petroleum, natural gas and petrochemical)",Associate Professionals And Technicians,2777.0,4123.0,25-29
+31111,Chemistry technician,Associate Professionals And Technicians,3129.0,3546.0,25-29
+33311,Clearing/Forwarding agent,Associate Professionals And Technicians,3945.0,3984.0,25-29
+31412,Clinical research coordinator,Associate Professionals And Technicians,4161.0,4200.0,25-29
+35110,Computer systems operator,Associate Professionals And Technicians,4746.0,4746.0,25-29
+33120,Credit/Loans officer,Associate Professionals And Technicians,4000.0,4031.0,25-29
+31131,Electrical engineering technician,Associate Professionals And Technicians,3455.0,4326.0,25-29
+32200,Enrolled/Assistant nurse (excluding registered nurse),Associate Professionals And Technicians,2911.0,3087.0,25-29
+33494,Executive secretary,Associate Professionals And Technicians,3100.0,3100.0,25-29
+33320,Exhibition/Conference/Event planner,Associate Professionals And Technicians,3800.0,3813.0,25-29
+33160,Financial services back office administrator,Associate Professionals And Technicians,4574.0,4600.0,25-29
+31711,Fire and safety inspector,Associate Professionals And Technicians,3813.0,3987.0,25-29
+31593,Flight operations officer,Associate Professionals And Technicians,4384.0,4579.0,25-29
+31144,Instrumentation technician,Associate Professionals And Technicians,3362.0,3599.0,25-29
+34321,Interior designer,Associate Professionals And Technicians,3923.0,4000.0,25-29
+35123,IT support technician,Associate Professionals And Technicians,3155.0,3255.0,25-29
+34110,Legal associate professional,Associate Professionals And Technicians,5160.0,5313.0,25-29
+31132,Lift technician,Associate Professionals And Technicians,2883.0,3406.0,25-29
+33461,Logistics/Production planner,Associate Professionals And Technicians,3800.0,3920.0,25-29
+33491,Management executive,Associate Professionals And Technicians,4550.0,4550.0,25-29
+31171,Manufacturing engineering technician,Associate Professionals And Technicians,3568.0,3876.0,25-29
+31185,Marine draughtsperson,Associate Professionals And Technicians,4267.0,4350.0,25-29
+31151,Mechanical engineering technician,Associate Professionals And Technicians,2837.0,3058.0,25-29
+32120,Medical/Pathology laboratory technician,Associate Professionals And Technicians,3906.0,4027.0,25-29
+33225,Merchandising/Category executive,Associate Professionals And Technicians,3500.0,3700.0,25-29
+39910,Non-ordained religious associate professional,Associate Professionals And Technicians,3079.0,3088.0,25-29
+33224,Online sales channel executive,Associate Professionals And Technicians,3600.0,3664.0,25-29
+33492,Operations officer (administrative),Associate Professionals And Technicians,3812.0,3926.0,25-29
+32540,Optician,Associate Professionals And Technicians,3221.0,3435.0,25-29
+32591,Paramedic,Associate Professionals And Technicians,2252.0,3463.0,25-29
+32130,Pharmacy technician,Associate Professionals And Technicians,3124.0,3155.0,25-29
+34223,Physical fitness instructor,Associate Professionals And Technicians,2336.0,2854.0,25-29
+31601,Premises/Facilities maintenance officer,Associate Professionals And Technicians,3358.0,3464.0,25-29
+36100,Preschool education teacher,Associate Professionals And Technicians,3800.0,3888.0,25-29
+36910,Private tutor (academic),Associate Professionals And Technicians,5043.0,5100.0,25-29
+31172,Production engineering technician,Associate Professionals And Technicians,2967.0,3410.0,25-29
+33232,Purchasing agent,Associate Professionals And Technicians,3500.0,3580.0,25-29
+31175,Quality assurance technician,Associate Professionals And Technicians,3600.0,3658.0,25-29
+31124,Resident technical officer,Associate Professionals And Technicians,2228.0,2481.0,25-29
+31214,Rolling stock engineering technician,Associate Professionals And Technicians,2256.0,2631.0,25-29
+34122,Social work associate,Associate Professionals And Technicians,3238.0,3251.0,25-29
+33133,Tax associate professional,Associate Professionals And Technicians,4181.0,4300.0,25-29
+31596,Train operations officer,Associate Professionals And Technicians,2680.0,3101.0,25-29
+34123,Volunteer executive,Associate Professionals And Technicians,3865.0,3895.0,25-29
+43113,Audit clerk,Clerical Support Workers,3865.0,5025.0,25-29
+43121,Bank operations clerk,Clerical Support Workers,4460.0,4490.0,25-29
+42111,Bank teller,Clerical Support Workers,4060.0,4100.0,25-29
+43115,Billing clerk,Clerical Support Workers,3200.0,3225.0,25-29
+43111,Bookkeeper,Clerical Support Workers,3123.0,3150.0,25-29
+42246,Contact centre information clerk,Clerical Support Workers,3100.0,3162.0,25-29
+42245,Customer service officer/clerk,Clerical Support Workers,3000.0,3087.0,25-29
+41320,Data entry clerk,Clerical Support Workers,2421.0,2500.0,25-29
+43142,Enumerator/Market research interviewer,Clerical Support Workers,3106.0,3135.0,25-29
+42247,Hotel executive,Clerical Support Workers,2960.0,3154.0,25-29
+42242,Hotel receptionist,Clerical Support Workers,2797.0,3000.0,25-29
+43122,Insurance/Underwriting clerk,Clerical Support Workers,4239.0,4470.0,25-29
+43112,Ledger/Accounts clerk,Clerical Support Workers,3485.0,3500.0,25-29
+44170,Legal clerk,Clerical Support Workers,4240.0,4333.0,25-29
+44110,Library clerk,Clerical Support Workers,2580.0,2580.0,25-29
+43221,Material planning clerk,Clerical Support Workers,4250.0,4250.0,25-29
+42243,Medical/Dental receptionist,Clerical Support Workers,2744.0,2764.0,25-29
+41101,Office clerk,Clerical Support Workers,2725.0,2787.0,25-29
+40000,Office supervisor,Clerical Support Workers,3605.0,3723.0,25-29
+42244,Passenger services agent,Clerical Support Workers,2995.0,2995.0,25-29
+43114,Payroll/Wages clerk,Clerical Support Workers,3660.0,3681.0,25-29
+41102,Personnel/Human resource clerk,Clerical Support Workers,3119.0,3160.0,25-29
+43116,Procurement/Purchasing clerk,Clerical Support Workers,3077.0,3100.0,25-29
+43222,Production planning clerk,Clerical Support Workers,3515.0,3770.0,25-29
+42241,Receptionist (general),Clerical Support Workers,2689.0,2849.0,25-29
+41201,Secretary,Clerical Support Workers,3164.0,3200.0,25-29
+43231,Shipping clerk,Clerical Support Workers,3000.0,3100.0,25-29
+43211,Stock records clerk,Clerical Support Workers,2700.0,2777.0,25-29
+43212,Storekeeper,Clerical Support Workers,2408.0,2558.0,25-29
+42210,Travel consultant/reservation executive,Clerical Support Workers,2603.0,2700.0,25-29
+51322,Barista,Services And Sales Workers,2242.0,2450.0,25-29
+51421,Beautician,Services And Sales Workers,2100.0,2875.0,25-29
+51112,Cabin attendant/steward,Services And Sales Workers,3684.0,3687.0,25-29
+51311,Captain waiter/Waiter supervisor,Services And Sales Workers,2740.0,2950.0,25-29
+52302,Cashier (general),Services And Sales Workers,2116.0,2369.0,25-29
+53113,Child/After school care centre worker,Services And Sales Workers,2722.0,2800.0,25-29
+51201,Cook,Services And Sales Workers,2173.0,2325.0,25-29
+52492,Food service counter attendant,Services And Sales Workers,1900.0,2358.0,25-29
+51411,Hair stylist/Hairdresser,Services And Sales Workers,1524.0,1600.0,25-29
+53201,Healthcare assistant,Services And Sales Workers,2525.0,2576.0,25-29
+51501,Housekeeper (hotel and related establishment),Services And Sales Workers,2938.0,2968.0,25-29
+54144,Private security officer,Services And Sales Workers,2920.0,3137.0,25-29
+52201,Sales supervisor,Services And Sales Workers,2950.0,3100.0,25-29
+54142,Security supervisor,Services And Sales Workers,3659.0,3836.0,25-29
+54143,Senior private security officer,Services And Sales Workers,3170.0,3287.0,25-29
+54141,Senior security supervisor,Services And Sales Workers,3928.0,4181.0,25-29
+52202,Shop sales assistant,Services And Sales Workers,2525.0,2657.0,25-29
+53120,Teacher aide,Services And Sales Workers,3264.0,3277.0,25-29
+51312,Waiter,Services And Sales Workers,1737.0,1950.0,25-29
+75121,Baker,Craftsmen And Related Trades Workers,1908.0,2079.0,25-29
+74122,Electrical lift/escalator and related equipment fitter,Craftsmen And Related Trades Workers,2880.0,3707.0,25-29
+75440,Fumigator and related pest/weed controller,Craftsmen And Related Trades Workers,2206.0,2419.0,25-29
+71000,Supervisor/General foreman (building and related trades),Craftsmen And Related Trades Workers,1911.0,2200.0,25-29
+83311,Bus driver,Plant And Machine Operators And Assemblers,2230.0,2436.0,25-29
+83222,Chauffeur,Plant And Machine Operators And Assemblers,2300.0,2500.0,25-29
+83431,Crane/Hoist operator (excluding port),Plant And Machine Operators And Assemblers,3147.0,3500.0,25-29
+83441,Fork lift truck operator,Plant And Machine Operators And Assemblers,2427.0,2748.0,25-29
+83321,Lorry driver,Plant And Machine Operators And Assemblers,1771.0,1830.0,25-29
+83211,Motorcycle delivery worker,Plant And Machine Operators And Assemblers,2000.0,2058.0,25-29
+83322,Trailer-truck driver,Plant And Machine Operators And Assemblers,1727.0,2784.0,25-29
+83110,Train operator,Plant And Machine Operators And Assemblers,2111.0,2524.0,25-29
+83223,Van driver,Plant And Machine Operators And Assemblers,2110.0,2252.0,25-29
+91000,Cleaning supervisor,"Cleaners, Labourers And Related Workers",2161.0,2200.0,25-29
+91153,Dishwasher,"Cleaners, Labourers And Related Workers",1600.0,1620.0,25-29
+94102,Food/Drink stall assistant,"Cleaners, Labourers And Related Workers",1589.0,1614.0,25-29
+91121,Housekeeping/Linen room attendant,"Cleaners, Labourers And Related Workers",1842.0,1925.0,25-29
+94101,Kitchen assistant,"Cleaners, Labourers And Related Workers",2155.0,2492.0,25-29
+91131,Office/Commercial/Industrial establishment indoor cleaner,"Cleaners, Labourers And Related Workers",1915.0,2000.0,25-29
+96251,Office/Library attendant,"Cleaners, Labourers And Related Workers",3150.0,3150.0,25-29
+93334,Warehouse worker,"Cleaners, Labourers And Related Workers",2356.0,2534.0,25-29
+12112,Administration manager,Managers,6801.0,6863.0,30-39
+12221,Advertising/Public relations manager,Managers,7517.0,7655.0,30-39
+13430,Aged care services manager,Managers,5857.0,6070.0,30-39
+12113,Audit manager,Managers,9889.0,10000.0,30-39
+12111,Budgeting/Financial accounting manager,Managers,8780.0,8900.0,30-39
+12212,Business development manager,Managers,7813.0,8000.0,30-39
+12242,Call centre manager,Managers,4997.0,5100.0,30-39
+14321,Casino operations manager,Managers,7518.0,7518.0,30-39
+13301,Chief information officer/Chief technology officer/Chief information security officer,Managers,12911.0,13527.0,30-39
+11203,Chief operating officer/General manager,Managers,10689.0,10750.0,30-39
+12193,Cleaning operations manager,Managers,3400.0,4563.0,30-39
+11202,Company director,Managers,10882.0,11001.0,30-39
+13230,Construction manager,Managers,5111.0,5494.0,30-39
+12241,Customer service manager,Managers,7834.0,8000.0,30-39
+14391,Event manager,Managers,6042.0,6067.0,30-39
+13463,Financial risk manager,Managers,9743.0,9953.0,30-39
+13461,Financial services manager,Managers,9028.0,9210.0,30-39
+14123,Food and beverage operations manager,Managers,3811.0,3980.0,30-39
+13420,Health services manager,Managers,7366.0,7525.0,30-39
+14110,Hotel operations/Lodging services manager,Managers,4569.0,4795.0,30-39
+13304,ICT service manager,Managers,8088.0,8208.0,30-39
+12122,Industrial relations manager,Managers,6253.0,6595.0,30-39
+13462,Insurance services manager,Managers,8788.0,8856.0,30-39
+11201,Managing director/Chief executive officer,Managers,10000.0,10222.0,30-39
+13210,Manufacturing manager,Managers,4965.0,5180.0,30-39
+12222,Marketing manager,Managers,9140.0,9300.0,30-39
+12214,Merchandising/Category manager,Managers,7574.0,7776.0,30-39
+13303,Network/Communications/Infrastructure manager,Managers,8939.0,9281.0,30-39
+12215,Online sales channel manager,Managers,7755.0,7759.0,30-39
+12121,Personnel/Human resource manager,Managers,7440.0,7500.0,30-39
+12131,Policy manager,Managers,10325.0,10547.0,30-39
+13245,Port/Shipping operations manager,Managers,8975.0,9000.0,30-39
+12191,Premises/Facilities maintenance manager (excluding building security),Managers,7225.0,7286.0,30-39
+13410,Preschool education/Early intervention centre manager,Managers,7674.0,7784.0,30-39
+13242,Procurement/Purchasing manager,Managers,7172.0,7235.0,30-39
+13292,Quality control/assurance manager,Managers,7309.0,7688.0,30-39
+12213,Regional sales manager,Managers,9498.0,10235.0,30-39
+12230,Research and development manager,Managers,9044.0,9275.0,30-39
+14121,Restaurant manager,Managers,3515.0,4000.0,30-39
+14201,Retail manager,Managers,4522.0,4830.0,30-39
+12133,Risk management manager,Managers,12127.0,12316.0,30-39
+12211,Sales manager,Managers,7105.0,7416.0,30-39
+13451,School principal,Managers,6369.0,6500.0,30-39
+12194,Security manager,Managers,7965.0,8000.0,30-39
+13302,Software and applications manager,Managers,10000.0,10101.0,30-39
+14310,Sports centre manager,Managers,4970.0,5265.0,30-39
+12132,Strategic planning manager,Managers,9587.0,9751.0,30-39
+13241,Supply and distribution/Logistics/Warehousing manager,Managers,6948.0,7081.0,30-39
+13291,Technical/Engineering services manager (excluding transport),Managers,7352.0,7605.0,30-39
+12123,Training manager,Managers,6937.0,7068.0,30-39
+13243,Transport/Technical operations manager (excluding port and shipping operations),Managers,6315.0,6380.0,30-39
+14202,Wholesale trade manager,Managers,8500.0,8623.0,30-39
+24111,Accountant (excluding tax accountant),Professionals,5888.0,6000.0,30-39
+21213,Actuary,Professionals,8325.0,8426.0,30-39
+26111,Advocate/Solicitor (practising),Professionals,10000.0,12500.0,30-39
+21471,Aeronautical engineer,Professionals,6152.0,6165.0,30-39
+21443,Air-conditioning/Refrigeration engineer,Professionals,6500.0,6683.0,30-39
+25141,Applications/Systems programmer,Professionals,7785.0,7819.0,30-39
+25143,Artificial intelligence/Machine learning engineer,Professionals,11299.0,11519.0,30-39
+21524,Audio/Video equipment engineer,Professionals,4947.0,4972.0,30-39
+22661,Audiologist,Professionals,5561.0,5561.0,30-39
+24112,Auditor (accounting),Professionals,6800.0,6884.0,30-39
+21413,Automation engineer,Professionals,6892.0,6997.0,30-39
+21311,Biologist,Professionals,5657.0,7194.0,30-39
+21491,Biomedical engineer,Professionals,7194.0,7298.0,30-39
+21610,Building architect,Professionals,5850.0,6000.0,30-39
+21422,Building construction engineer,Professionals,5303.0,5585.0,30-39
+24212,Business consultant,Professionals,7150.0,7276.0,30-39
+24122,Business valuer,Professionals,8336.0,8726.0,30-39
+24213,Business/Financial project management professional,Professionals,6795.0,6810.0,30-39
+21451,Chemical engineer (excluding petroleum and petrochemical),Professionals,5877.0,6100.0,30-39
+21452,Chemical engineer (petroleum),Professionals,9266.0,9307.0,30-39
+21130,Chemist,Professionals,5244.0,5761.0,30-39
+21421,Civil engineer,Professionals,6000.0,6180.0,30-39
+21347,Clinical research professional,Professionals,8021.0,8021.0,30-39
+25231,Cloud specialist,Professionals,8729.0,8866.0,30-39
+21721,Commercial airline pilot,Professionals,12255.0,12255.0,30-39
+24132,Compliance officer/Risk analyst (financial),Professionals,8066.0,8364.0,30-39
+21522,Computer engineer,Professionals,6019.0,6174.0,30-39
+26413,Content writer,Professionals,6232.0,6247.0,30-39
+26633,Counsellor (family),Professionals,4444.0,4450.0,30-39
+24311,Creative advertising professional,Professionals,6925.0,6995.0,30-39
+25241,Cyber risk specialist,Professionals,9086.0,9673.0,30-39
+25245,Cybersecurity architect,Professionals,9480.0,9590.0,30-39
+25291,Data centre engineer,Professionals,7074.0,7254.0,30-39
+25213,Data engineer,Professionals,8681.0,8726.0,30-39
+21222,Data scientist,Professionals,9110.0,9693.0,30-39
+25211,Data/Database administrator,Professionals,7242.0,7542.0,30-39
+25125,DevOps engineer,Professionals,6974.0,7074.0,30-39
+22693,Diagnostic radiographer,Professionals,6303.0,6415.0,30-39
+22651,Dietitian,Professionals,5214.0,5214.0,30-39
+24314,Digital marketing professional,Professionals,6047.0,6100.0,30-39
+26310,Economist,Professionals,15158.0,15158.0,30-39
+26422,Editor (news/periodicals),Professionals,7675.0,7800.0,30-39
+26544,Editor (radio/television/video),Professionals,5010.0,5010.0,30-39
+21511,Electrical engineer,Professionals,5731.0,6078.0,30-39
+21521,Electronics engineer,Professionals,7000.0,7776.0,30-39
+21526,Embedded systems engineer,Professionals,7177.0,7177.0,30-39
+25113,Enterprise/Solution/Software architect,Professionals,11366.0,12000.0,30-39
+21430,Environmental engineer,Professionals,5677.0,5687.0,30-39
+21331,Environmental officer (environmental protection),Professionals,6056.0,6056.0,30-39
+24232,Executive search consultant,Professionals,3505.0,3663.0,30-39
+21631,Fashion designer,Professionals,4958.0,5015.0,30-39
+24131,Financial analyst,Professionals,8309.0,8505.0,30-39
+24143,Financial derivatives dealer,Professionals,16279.0,16365.0,30-39
+24135,Financial product structurer,Professionals,8334.0,8402.0,30-39
+24121,Financial/Investment adviser,Professionals,7000.0,7303.0,30-39
+24133,Fund/Portfolio manager,Professionals,11043.0,11110.0,30-39
+22110,General practitioner/Physician,Professionals,7920.0,7979.0,30-39
+21661,Graphic designer,Professionals,4510.0,4585.0,30-39
+24231,Human resource consultant (excluding executive search consultant),Professionals,6700.0,6829.0,30-39
+25112,ICT business process consultant/Business analyst,Professionals,7156.0,7242.0,30-39
+25151,ICT quality assurance specialist,Professionals,7000.0,7056.0,30-39
+24333,ICT sales and services professional,Professionals,12500.0,15575.0,30-39
+21442,Industrial machinery/tools engineer,Professionals,5556.0,5759.0,30-39
+24234,Industrial relations officer,Professionals,5420.0,6337.0,30-39
+21493,Industrial safety engineer,Professionals,4920.0,5279.0,30-39
+26112,"In-house legal counsel (excluding judiciary, ministries and statutory boards)",Professionals,12504.0,13078.0,30-39
+21525,Instrumentation engineer,Professionals,5940.0,6028.0,30-39
+24160,Insurance underwriter,Professionals,7979.0,8055.0,30-39
+25124,Interaction designer,Professionals,8755.0,8822.0,30-39
+25232,IT infrastructure specialist,Professionals,6840.0,7000.0,30-39
+26421,Journalist,Professionals,6334.0,6336.0,30-39
+26221,Librarian,Professionals,5284.0,5300.0,30-39
+21513,Lift engineer,Professionals,4762.0,4969.0,30-39
+24211,Management consultant,Professionals,8675.0,8811.0,30-39
+21411,Manufacturing engineer,Professionals,5526.0,6013.0,30-39
+21473,Marine engineer,Professionals,4876.0,5605.0,30-39
+21714,Marine superintendent,Professionals,7424.0,7464.0,30-39
+24312,Market research professional,Professionals,7500.0,7800.0,30-39
+24313,Marketing strategy/planning professional,Professionals,8400.0,8575.0,30-39
+21492,Materials engineer,Professionals,6308.0,6326.0,30-39
+21441,Mechanical engineer,Professionals,5415.0,5665.0,30-39
+21531,Media/Broadcast engineer,Professionals,4625.0,4630.0,30-39
+21346,Medical scientist,Professionals,7975.0,8139.0,30-39
+26622,Medical social worker,Professionals,5001.0,5090.0,30-39
+24332,Medical/Pharmaceutical products sales professional,Professionals,6289.0,6643.0,30-39
+26361,Minister of religion,Professionals,3859.0,3859.0,30-39
+21662,Multimedia designer/artist/animator,Professionals,5900.0,5900.0,30-39
+25123,Multimedia-games developer/designer,Professionals,7555.0,7794.0,30-39
+25220,Network/Server/Applications/Computer systems administrator,Professionals,5200.0,5250.0,30-39
+22680,Occupational therapist,Professionals,5444.0,5498.0,30-39
+24352,Oil/Bunker trader,Professionals,10452.0,10951.0,30-39
+21212,Operations research analyst,Professionals,8939.0,9087.0,30-39
+24233,Personnel/Human resource officer,Professionals,4703.0,4790.0,30-39
+22621,Pharmacist (patient care),Professionals,5887.0,5909.0,30-39
+22640,Physiotherapist,Professionals,5665.0,5690.0,30-39
+24221,Policy administration professional,Professionals,6303.0,6372.0,30-39
+21415,Process engineer,Professionals,5801.0,6030.0,30-39
+26541,Producer (stage/film/television/commercial/video/radio),Professionals,5744.0,5750.0,30-39
+21632,Product/Industrial designer,Professionals,7443.0,7450.0,30-39
+21412,Production engineer,Professionals,5301.0,5410.0,30-39
+24320,Public relations/Corporate communications professional,Professionals,5115.0,5250.0,30-39
+21414,Quality control/assurance engineer,Professionals,5632.0,5735.0,30-39
+21494,Quantity surveyor,Professionals,4800.0,5000.0,30-39
+22694,Radiation therapist,Professionals,5528.0,5622.0,30-39
+22200,Registered nurse and related nursing professional (excluding enrolled nurse),Professionals,5046.0,5348.0,30-39
+24291,Research officer (non-statistical),Professionals,6526.0,6529.0,30-39
+24315,Revenue specialist,Professionals,6601.0,6904.0,30-39
+21475,Rolling stock engineer,Professionals,5859.0,5859.0,30-39
+24334,Sales professional (institutional sales of financial products),Professionals,8771.0,9017.0,30-39
+24141,Securities/Finance dealer,Professionals,7000.0,7333.0,30-39
+24362,Ship broker,Professionals,12960.0,14000.0,30-39
+26621,Social worker (general),Professionals,4775.0,4854.0,30-39
+25121,Software developer,Professionals,8000.0,8169.0,30-39
+22662,Speech therapist,Professionals,5509.0,5509.0,30-39
+21231,Statistical officer/Data analyst,Professionals,6808.0,7037.0,30-39
+21221,Statistician,Professionals,7243.0,7243.0,30-39
+25111,Systems designer/analyst,Professionals,6541.0,6573.0,30-39
+24113,Tax accountant,Professionals,9550.0,9650.0,30-39
+24331,Technical sales professional,Professionals,5238.0,5914.0,30-39
+21712,Technical superintendent,Professionals,6158.0,6158.0,30-39
+26414,Technical writer,Professionals,5557.0,6041.0,30-39
+23300,Technical/Vocational/Commercial education institute teacher/trainer,Professionals,4660.0,4690.0,30-39
+21532,Telecommunications engineer,Professionals,5640.0,5695.0,30-39
+24361,Trade broker,Professionals,8000.0,9000.0,30-39
+24240,Training/Staff development professional,Professionals,5738.0,6046.0,30-39
+26431,Translator,Professionals,6270.0,6270.0,30-39
+24134,Treasury manager,Professionals,10495.0,10580.0,30-39
+23101,University lecturer,Professionals,8814.0,8829.0,30-39
+25122,Web/Mobile applications developer,Professionals,6350.0,6350.0,30-39
+31211,Aeronautical engineering technician,Associate Professionals And Technicians,4788.0,5001.0,30-39
+33222,After sales adviser/Client account service executive,Associate Professionals And Technicians,4316.0,4450.0,30-39
+31594,Air cargo officer,Associate Professionals And Technicians,3910.0,3961.0,30-39
+31152,Air-conditioning/Refrigeration engineering technician,Associate Professionals And Technicians,3819.0,3860.0,30-39
+33151,Appraiser/Valuer (excluding intangible asset valuer),Associate Professionals And Technicians,3130.0,3295.0,30-39
+31184,Architectural draughtsperson,Associate Professionals And Technicians,4513.0,4650.0,30-39
+33152,Assessor,Associate Professionals And Technicians,4890.0,4900.0,30-39
+33131,Assistant accountant,Associate Professionals And Technicians,4409.0,4500.0,30-39
+31006,Assistant manufacturing engineer,Associate Professionals And Technicians,3087.0,3351.0,30-39
+31004,Assistant mechanical engineer,Associate Professionals And Technicians,3645.0,4147.0,30-39
+31143,Audio/Video equipment technician,Associate Professionals And Technicians,3690.0,3938.0,30-39
+33132,Audit associate professional,Associate Professionals And Technicians,6800.0,6800.0,30-39
+31212,Automotive engineering technician,Associate Professionals And Technicians,2609.0,3347.0,30-39
+33221,Business development executive,Associate Professionals And Technicians,5103.0,5356.0,30-39
+33231,Buyer,Associate Professionals And Technicians,4705.0,4914.0,30-39
+34341,Chef (excluding pastry chef),Associate Professionals And Technicians,3874.0,4000.0,30-39
+31161,"Chemical engineering technician (excluding petroleum, natural gas and petrochemical)",Associate Professionals And Technicians,3929.0,5495.0,30-39
+31162,Chemical engineering technician (petroleum/natural gas),Associate Professionals And Technicians,4434.0,5663.0,30-39
+31111,Chemistry technician,Associate Professionals And Technicians,3782.0,4350.0,30-39
+31183,Civil/Structural engineering draughtsperson,Associate Professionals And Technicians,4180.0,4250.0,30-39
+33311,Clearing/Forwarding agent,Associate Professionals And Technicians,4200.0,4300.0,30-39
+31412,Clinical research coordinator,Associate Professionals And Technicians,5018.0,5125.0,30-39
+35110,Computer systems operator,Associate Professionals And Technicians,5162.0,5200.0,30-39
+33120,Credit/Loans officer,Associate Professionals And Technicians,4827.0,4827.0,30-39
+33493,Crewing executive (ship),Associate Professionals And Technicians,4725.0,4910.0,30-39
+31131,Electrical engineering technician,Associate Professionals And Technicians,3520.0,4008.0,30-39
+31141,Electronics engineering technician,Associate Professionals And Technicians,3653.0,3834.0,30-39
+33330,Employment agent/Labour contractor,Associate Professionals And Technicians,4263.0,4525.0,30-39
+32200,Enrolled/Assistant nurse (excluding registered nurse),Associate Professionals And Technicians,3408.0,3635.0,30-39
+32571,Environmental inspector (environmental public health),Associate Professionals And Technicians,5926.0,6044.0,30-39
+33494,Executive secretary,Associate Professionals And Technicians,4730.0,4765.0,30-39
+33320,Exhibition/Conference/Event planner,Associate Professionals And Technicians,4651.0,4735.0,30-39
+33160,Financial services back office administrator,Associate Professionals And Technicians,5694.0,5845.0,30-39
+31711,Fire and safety inspector,Associate Professionals And Technicians,4524.0,4700.0,30-39
+31593,Flight operations officer,Associate Professionals And Technicians,4868.0,5004.0,30-39
+31144,Instrumentation technician,Associate Professionals And Technicians,4135.0,4493.0,30-39
+33211,Insurance sales agent/broker,Associate Professionals And Technicians,6083.0,6120.0,30-39
+34321,Interior designer,Associate Professionals And Technicians,4400.0,4526.0,30-39
+35121,IT infrastructure technician,Associate Professionals And Technicians,5483.0,5635.0,30-39
+35123,IT support technician,Associate Professionals And Technicians,4600.0,4760.0,30-39
+34342,Kitchen operations head/supervisor,Associate Professionals And Technicians,4507.0,4680.0,30-39
+36201,Language instructor (extracurriculum),Associate Professionals And Technicians,4030.0,4160.0,30-39
+34110,Legal associate professional,Associate Professionals And Technicians,5670.0,5701.0,30-39
+34331,Library officer,Associate Professionals And Technicians,3045.0,3080.0,30-39
+31132,Lift technician,Associate Professionals And Technicians,3215.0,4000.0,30-39
+33461,Logistics/Production planner,Associate Professionals And Technicians,4578.0,4762.0,30-39
+33491,Management executive,Associate Professionals And Technicians,4550.0,4655.0,30-39
+31171,Manufacturing engineering technician,Associate Professionals And Technicians,4058.0,4657.0,30-39
+31185,Marine draughtsperson,Associate Professionals And Technicians,5557.0,5600.0,30-39
+31510,Marine engineering officer,Associate Professionals And Technicians,3828.0,3850.0,30-39
+31213,Marine surveyor (ship/nautical),Associate Professionals And Technicians,7585.0,7585.0,30-39
+31151,Mechanical engineering technician,Associate Professionals And Technicians,3347.0,3744.0,30-39
+32120,Medical/Pathology laboratory technician,Associate Professionals And Technicians,4905.0,5020.0,30-39
+33225,Merchandising/Category executive,Associate Professionals And Technicians,4119.0,4364.0,30-39
+39910,Non-ordained religious associate professional,Associate Professionals And Technicians,4006.0,4030.0,30-39
+32572,Occupational health and safety inspector,Associate Professionals And Technicians,4200.0,4440.0,30-39
+33224,Online sales channel executive,Associate Professionals And Technicians,4546.0,4678.0,30-39
+33492,Operations officer (administrative),Associate Professionals And Technicians,4304.0,4449.0,30-39
+32540,Optician,Associate Professionals And Technicians,3713.0,4400.0,30-39
+32591,Paramedic,Associate Professionals And Technicians,2784.0,4187.0,30-39
+34343,Pastry chef,Associate Professionals And Technicians,3651.0,3977.0,30-39
+32130,Pharmacy technician,Associate Professionals And Technicians,3772.0,3839.0,30-39
+34223,Physical fitness instructor,Associate Professionals And Technicians,2356.0,2704.0,30-39
+31574,Port/Shipping operations supervisor,Associate Professionals And Technicians,5000.0,5180.0,30-39
+31601,Premises/Facilities maintenance officer,Associate Professionals And Technicians,3976.0,4012.0,30-39
+36100,Preschool education teacher,Associate Professionals And Technicians,4194.0,4278.0,30-39
+36910,Private tutor (academic),Associate Professionals And Technicians,4140.0,4140.0,30-39
+31172,Production engineering technician,Associate Professionals And Technicians,4131.0,4433.0,30-39
+33232,Purchasing agent,Associate Professionals And Technicians,4135.0,4200.0,30-39
+31175,Quality assurance technician,Associate Professionals And Technicians,5241.0,5675.0,30-39
+36991,Relief teacher,Associate Professionals And Technicians,3700.0,3700.0,30-39
+31124,Resident technical officer,Associate Professionals And Technicians,2513.0,2838.0,30-39
+31597,Road transport operations officer,Associate Professionals And Technicians,3079.0,4192.0,30-39
+31573,Road transport supervisor,Associate Professionals And Technicians,3015.0,3679.0,30-39
+31214,Rolling stock engineering technician,Associate Professionals And Technicians,2560.0,2936.0,30-39
+31720,Safety inspector (vehicles/processes/products),Associate Professionals And Technicians,3900.0,4200.0,30-39
+33394,Safety/Security consultant,Associate Professionals And Technicians,6908.0,6908.0,30-39
+33312,Shipping agent/Boarding officer,Associate Professionals And Technicians,4000.0,4140.0,30-39
+34122,Social work associate,Associate Professionals And Technicians,4280.0,4330.0,30-39
+34221,Sports coach,Associate Professionals And Technicians,4090.0,4140.0,30-39
+33133,Tax associate professional,Associate Professionals And Technicians,4370.0,4450.0,30-39
+35220,Telecommunications engineering technician,Associate Professionals And Technicians,2910.0,3150.0,30-39
+31596,Train operations officer,Associate Professionals And Technicians,2993.0,3469.0,30-39
+31572,Train service supervisor,Associate Professionals And Technicians,2431.0,2840.0,30-39
+34323,Visual merchandiser,Associate Professionals And Technicians,4033.0,4033.0,30-39
+34123,Volunteer executive,Associate Professionals And Technicians,3975.0,3990.0,30-39
+43113,Audit clerk,Clerical Support Workers,4500.0,5125.0,30-39
+43121,Bank operations clerk,Clerical Support Workers,5564.0,5611.0,30-39
+42111,Bank teller,Clerical Support Workers,4572.0,4572.0,30-39
+42141,Bill collector,Clerical Support Workers,3863.0,3863.0,30-39
+43115,Billing clerk,Clerical Support Workers,3499.0,3541.0,30-39
+43111,Bookkeeper,Clerical Support Workers,3620.0,3717.0,30-39
+42246,Contact centre information clerk,Clerical Support Workers,3409.0,3605.0,30-39
+42245,Customer service officer/clerk,Clerical Support Workers,3510.0,3610.0,30-39
+41320,Data entry clerk,Clerical Support Workers,2400.0,2500.0,30-39
+43151,Data processing control clerk,Clerical Support Workers,2711.0,2800.0,30-39
+43142,Enumerator/Market research interviewer,Clerical Support Workers,3206.0,3231.0,30-39
+42247,Hotel executive,Clerical Support Workers,3000.0,3181.0,30-39
+42242,Hotel receptionist,Clerical Support Workers,3061.0,3374.0,30-39
+43122,Insurance/Underwriting clerk,Clerical Support Workers,4467.0,4645.0,30-39
+43232,Land transport clerk,Clerical Support Workers,3100.0,3479.0,30-39
+43112,Ledger/Accounts clerk,Clerical Support Workers,3613.0,3680.0,30-39
+44170,Legal clerk,Clerical Support Workers,4601.0,4700.0,30-39
+44110,Library clerk,Clerical Support Workers,2580.0,2580.0,30-39
+43221,Material planning clerk,Clerical Support Workers,4866.0,4976.0,30-39
+42243,Medical/Dental receptionist,Clerical Support Workers,2970.0,2997.0,30-39
+41101,Office clerk,Clerical Support Workers,2770.0,2800.0,30-39
+40000,Office supervisor,Clerical Support Workers,4047.0,4200.0,30-39
+42244,Passenger services agent,Clerical Support Workers,3391.0,3410.0,30-39
+43114,Payroll/Wages clerk,Clerical Support Workers,4430.0,4500.0,30-39
+41102,Personnel/Human resource clerk,Clerical Support Workers,3278.0,3340.0,30-39
+43116,Procurement/Purchasing clerk,Clerical Support Workers,3191.0,3250.0,30-39
+43222,Production planning clerk,Clerical Support Workers,3592.0,3708.0,30-39
+42241,Receptionist (general),Clerical Support Workers,3000.0,3097.0,30-39
+41201,Secretary,Clerical Support Workers,4182.0,4260.0,30-39
+43231,Shipping clerk,Clerical Support Workers,3590.0,3641.0,30-39
+43211,Stock records clerk,Clerical Support Workers,2797.0,2967.0,30-39
+43212,Storekeeper,Clerical Support Workers,2661.0,2822.0,30-39
+42210,Travel consultant/reservation executive,Clerical Support Workers,3570.0,3600.0,30-39
+51132,Attractions guide,Services And Sales Workers,4127.0,4127.0,30-39
+51322,Barista,Services And Sales Workers,2300.0,2550.0,30-39
+51421,Beautician,Services And Sales Workers,2200.0,2793.0,30-39
+51702,Bookmaker/Croupier/Casino dealer and related gaming worker,Services And Sales Workers,3853.0,3966.0,30-39
+51112,Cabin attendant/steward,Services And Sales Workers,4350.0,4353.0,30-39
+51311,Captain waiter/Waiter supervisor,Services And Sales Workers,2879.0,3068.0,30-39
+52302,Cashier (general),Services And Sales Workers,2300.0,2508.0,30-39
+51111,Chief steward,Services And Sales Workers,4705.0,4705.0,30-39
+53113,Child/After school care centre worker,Services And Sales Workers,3899.0,4100.0,30-39
+51201,Cook,Services And Sales Workers,2657.0,2894.0,30-39
+53203,Dental aide/assistant,Services And Sales Workers,2883.0,2901.0,30-39
+52492,Food service counter attendant,Services And Sales Workers,1900.0,2339.0,30-39
+51701,Gaming supervisor,Services And Sales Workers,4249.0,4335.0,30-39
+51411,Hair stylist/Hairdresser,Services And Sales Workers,1577.0,1600.0,30-39
+53201,Healthcare assistant,Services And Sales Workers,2458.0,2613.0,30-39
+51501,Housekeeper (hotel and related establishment),Services And Sales Workers,4026.0,4120.0,30-39
+51942,Keeper/Trainer in zoological/bird/aquatic park,Services And Sales Workers,3177.0,3178.0,30-39
+54150,Lifeguard,Services And Sales Workers,2930.0,3012.0,30-39
+54144,Private security officer,Services And Sales Workers,2962.0,3170.0,30-39
+51121,Rail station service assistant,Services And Sales Workers,2648.0,3165.0,30-39
+52421,Sales demonstrator,Services And Sales Workers,1938.0,2398.0,30-39
+52201,Sales supervisor,Services And Sales Workers,3200.0,3415.0,30-39
+52422,Salesperson (door-to-door),Services And Sales Workers,3400.0,4400.0,30-39
+54142,Security supervisor,Services And Sales Workers,3521.0,3778.0,30-39
+51202,Senior cook,Services And Sales Workers,2873.0,3042.0,30-39
+54143,Senior private security officer,Services And Sales Workers,3170.0,3353.0,30-39
+54141,Senior security supervisor,Services And Sales Workers,3762.0,3945.0,30-39
+52202,Shop sales assistant,Services And Sales Workers,2478.0,2656.0,30-39
+53120,Teacher aide,Services And Sales Workers,3413.0,3413.0,30-39
+52440,Telemarketer,Services And Sales Workers,3800.0,4000.0,30-39
+51312,Waiter,Services And Sales Workers,1576.0,1600.0,30-39
+75121,Baker,Craftsmen And Related Trades Workers,2200.0,2448.0,30-39
+74122,Electrical lift/escalator and related equipment fitter,Craftsmen And Related Trades Workers,3617.0,4033.0,30-39
+75440,Fumigator and related pest/weed controller,Craftsmen And Related Trades Workers,2273.0,2430.0,30-39
+71000,Supervisor/General foreman (building and related trades),Craftsmen And Related Trades Workers,2000.0,2000.0,30-39
+75000,Supervisor/General foreman (food processing/woodworking/garment/leather and related trades),Craftsmen And Related Trades Workers,3102.0,3181.0,30-39
+72000,Supervisor/General foreman (metal/machinery and related trades),Craftsmen And Related Trades Workers,3620.0,4018.0,30-39
+83311,Bus driver,Plant And Machine Operators And Assemblers,2337.0,3377.0,30-39
+83222,Chauffeur,Plant And Machine Operators And Assemblers,2752.0,3000.0,30-39
+83431,Crane/Hoist operator (excluding port),Plant And Machine Operators And Assemblers,3600.0,4830.0,30-39
+83441,Fork lift truck operator,Plant And Machine Operators And Assemblers,2500.0,2810.0,30-39
+83321,Lorry driver,Plant And Machine Operators And Assemblers,2200.0,2476.0,30-39
+83211,Motorcycle delivery worker,Plant And Machine Operators And Assemblers,2257.0,2455.0,30-39
+83322,Trailer-truck driver,Plant And Machine Operators And Assemblers,2029.0,3412.0,30-39
+83110,Train operator,Plant And Machine Operators And Assemblers,2368.0,2829.0,30-39
+83223,Van driver,Plant And Machine Operators And Assemblers,2252.0,2500.0,30-39
+83324,Waste truck driver,Plant And Machine Operators And Assemblers,2830.0,4548.0,30-39
+91000,Cleaning supervisor,"Cleaners, Labourers And Related Workers",2209.0,2284.0,30-39
+91153,Dishwasher,"Cleaners, Labourers And Related Workers",1700.0,1700.0,30-39
+94103,Fast food preparer,"Cleaners, Labourers And Related Workers",1987.0,2503.0,30-39
+91151,Food and beverage establishment general cleaner,"Cleaners, Labourers And Related Workers",1594.0,1600.0,30-39
+94102,Food/Drink stall assistant,"Cleaners, Labourers And Related Workers",1600.0,1600.0,30-39
+93201,Hand packer,"Cleaners, Labourers And Related Workers",1875.0,1969.0,30-39
+91121,Housekeeping/Linen room attendant,"Cleaners, Labourers And Related Workers",2050.0,2118.0,30-39
+94101,Kitchen assistant,"Cleaners, Labourers And Related Workers",2000.0,2165.0,30-39
+92142,Landscape worker,"Cleaners, Labourers And Related Workers",1977.0,2000.0,30-39
+91131,Office/Commercial/Industrial establishment indoor cleaner,"Cleaners, Labourers And Related Workers",1900.0,1910.0,30-39
+91133,Office/Commercial/Industrial establishment multi-skilled cleaner cum machine operator,"Cleaners, Labourers And Related Workers",2325.0,2475.0,30-39
+91132,Office/Commercial/Industrial establishment outdoor cleaner,"Cleaners, Labourers And Related Workers",2325.0,2379.0,30-39
+96251,Office/Library attendant,"Cleaners, Labourers And Related Workers",3128.0,3141.0,30-39
+91161,Residential/Open areas general cleaner,"Cleaners, Labourers And Related Workers",2100.0,2325.0,30-39
+93334,Warehouse worker,"Cleaners, Labourers And Related Workers",2463.0,2744.0,30-39
+12112,Administration manager,Managers,8500.0,8600.0,40-49
+12221,Advertising/Public relations manager,Managers,9594.0,9710.0,40-49
+13430,Aged care services manager,Managers,8130.0,8640.0,40-49
+12113,Audit manager,Managers,11532.0,11614.0,40-49
+12111,Budgeting/Financial accounting manager,Managers,11216.0,11505.0,40-49
+12212,Business development manager,Managers,11000.0,11333.0,40-49
+14321,Casino operations manager,Managers,8208.0,8216.0,40-49
+13301,Chief information officer/Chief technology officer/Chief information security officer,Managers,16922.0,17055.0,40-49
+11203,Chief operating officer/General manager,Managers,14372.0,14572.0,40-49
+12193,Cleaning operations manager,Managers,4910.0,5500.0,40-49
+11202,Company director,Managers,14984.0,15213.0,40-49
+13230,Construction manager,Managers,6600.0,7000.0,40-49
+12241,Customer service manager,Managers,9573.0,9992.0,40-49
+14391,Event manager,Managers,7288.0,7503.0,40-49
+13463,Financial risk manager,Managers,14947.0,15243.0,40-49
+13461,Financial services manager,Managers,14342.0,15042.0,40-49
+14123,Food and beverage operations manager,Managers,4279.0,4468.0,40-49
+13420,Health services manager,Managers,9407.0,9439.0,40-49
+14110,Hotel operations/Lodging services manager,Managers,5628.0,5771.0,40-49
+13304,ICT service manager,Managers,10438.0,10541.0,40-49
+12122,Industrial relations manager,Managers,7375.0,8320.0,40-49
+13462,Insurance services manager,Managers,12696.0,12736.0,40-49
+11201,Managing director/Chief executive officer,Managers,15480.0,16000.0,40-49
+13210,Manufacturing manager,Managers,8034.0,8330.0,40-49
+12222,Marketing manager,Managers,11901.0,12201.0,40-49
+13493,Media/Broadcast manager,Managers,8883.0,8890.0,40-49
+12214,Merchandising/Category manager,Managers,8494.0,8665.0,40-49
+13303,Network/Communications/Infrastructure manager,Managers,10490.0,10630.0,40-49
+12215,Online sales channel manager,Managers,11334.0,11515.0,40-49
+12121,Personnel/Human resource manager,Managers,9889.0,10117.0,40-49
+12131,Policy manager,Managers,14318.0,14318.0,40-49
+13245,Port/Shipping operations manager,Managers,10760.0,10860.0,40-49
+13244,Postal service manager,Managers,11611.0,12516.0,40-49
+12191,Premises/Facilities maintenance manager (excluding building security),Managers,8328.0,8458.0,40-49
+13410,Preschool education/Early intervention centre manager,Managers,9123.0,9145.0,40-49
+13242,Procurement/Purchasing manager,Managers,9400.0,9555.0,40-49
+13292,Quality control/assurance manager,Managers,9708.0,10160.0,40-49
+12213,Regional sales manager,Managers,12213.0,12722.0,40-49
+12230,Research and development manager,Managers,11938.0,12221.0,40-49
+14121,Restaurant manager,Managers,3956.0,4250.0,40-49
+14201,Retail manager,Managers,5533.0,5842.0,40-49
+12133,Risk management manager,Managers,17325.0,18943.0,40-49
+12211,Sales manager,Managers,9320.0,9852.0,40-49
+13451,School principal,Managers,7049.0,7127.0,40-49
+12194,Security manager,Managers,8122.0,8122.0,40-49
+13441,Social services manager,Managers,6463.0,6507.0,40-49
+13302,Software and applications manager,Managers,12555.0,13085.0,40-49
+14310,Sports centre manager,Managers,5653.0,6802.0,40-49
+12132,Strategic planning manager,Managers,11361.0,11625.0,40-49
+13241,Supply and distribution/Logistics/Warehousing manager,Managers,9188.0,9581.0,40-49
+13291,Technical/Engineering services manager (excluding transport),Managers,10525.0,10802.0,40-49
+12123,Training manager,Managers,8260.0,8361.0,40-49
+13243,Transport/Technical operations manager (excluding port and shipping operations),Managers,6674.0,6798.0,40-49
+14324,Wellness centre manager,Managers,4000.0,6176.0,40-49
+14202,Wholesale trade manager,Managers,10855.0,11280.0,40-49
+24111,Accountant (excluding tax accountant),Professionals,6438.0,6540.0,40-49
+21213,Actuary,Professionals,11230.0,11309.0,40-49
+21471,Aeronautical engineer,Professionals,8132.0,8146.0,40-49
+21443,Air-conditioning/Refrigeration engineer,Professionals,7632.0,7742.0,40-49
+25141,Applications/Systems programmer,Professionals,9235.0,9374.0,40-49
+21524,Audio/Video equipment engineer,Professionals,5570.0,5570.0,40-49
+24112,Auditor (accounting),Professionals,9000.0,9300.0,40-49
+21413,Automation engineer,Professionals,11899.0,11899.0,40-49
+21311,Biologist,Professionals,8006.0,9671.0,40-49
+21491,Biomedical engineer,Professionals,9745.0,10037.0,40-49
+21610,Building architect,Professionals,8400.0,9000.0,40-49
+21422,Building construction engineer,Professionals,6000.0,7000.0,40-49
+24212,Business consultant,Professionals,10000.0,10238.0,40-49
+24122,Business valuer,Professionals,11625.0,12532.0,40-49
+24213,Business/Financial project management professional,Professionals,7978.0,8689.0,40-49
+21451,Chemical engineer (excluding petroleum and petrochemical),Professionals,7000.0,7139.0,40-49
+21452,Chemical engineer (petroleum),Professionals,10256.0,10301.0,40-49
+21130,Chemist,Professionals,8233.0,9052.0,40-49
+21421,Civil engineer,Professionals,6841.0,7150.0,40-49
+21347,Clinical research professional,Professionals,9811.0,9916.0,40-49
+25231,Cloud specialist,Professionals,15824.0,16254.0,40-49
+21721,Commercial airline pilot,Professionals,17809.0,17809.0,40-49
+24132,Compliance officer/Risk analyst (financial),Professionals,12352.0,13383.0,40-49
+21522,Computer engineer,Professionals,7651.0,7882.0,40-49
+26413,Content writer,Professionals,9780.0,9780.0,40-49
+24311,Creative advertising professional,Professionals,8200.0,8200.0,40-49
+25241,Cyber risk specialist,Professionals,12607.0,13628.0,40-49
+25245,Cybersecurity architect,Professionals,13536.0,13730.0,40-49
+25291,Data centre engineer,Professionals,7776.0,8012.0,40-49
+21222,Data scientist,Professionals,10294.0,11154.0,40-49
+25211,Data/Database administrator,Professionals,10898.0,11098.0,40-49
+25125,DevOps engineer,Professionals,8551.0,8874.0,40-49
+22693,Diagnostic radiographer,Professionals,8858.0,8927.0,40-49
+24314,Digital marketing professional,Professionals,6966.0,7216.0,40-49
+26310,Economist,Professionals,19752.0,20000.0,40-49
+26422,Editor (news/periodicals),Professionals,10493.0,10575.0,40-49
+26544,Editor (radio/television/video),Professionals,6690.0,6693.0,40-49
+21511,Electrical engineer,Professionals,6120.0,6541.0,40-49
+21521,Electronics engineer,Professionals,8677.0,9193.0,40-49
+21526,Embedded systems engineer,Professionals,8555.0,8555.0,40-49
+25113,Enterprise/Solution/Software architect,Professionals,15005.0,15888.0,40-49
+24131,Financial analyst,Professionals,11057.0,11620.0,40-49
+24143,Financial derivatives dealer,Professionals,19895.0,20000.0,40-49
+24121,Financial/Investment adviser,Professionals,12377.0,13598.0,40-49
+24133,Fund/Portfolio manager,Professionals,19464.0,19550.0,40-49
+22110,General practitioner/Physician,Professionals,13098.0,14550.0,40-49
+21661,Graphic designer,Professionals,4500.0,4590.0,40-49
+24231,Human resource consultant (excluding executive search consultant),Professionals,8244.0,8481.0,40-49
+25112,ICT business process consultant/Business analyst,Professionals,10032.0,10244.0,40-49
+25151,ICT quality assurance specialist,Professionals,8000.0,8500.0,40-49
+24333,ICT sales and services professional,Professionals,16833.0,17875.0,40-49
+21442,Industrial machinery/tools engineer,Professionals,5929.0,6324.0,40-49
+24234,Industrial relations officer,Professionals,5934.0,6822.0,40-49
+21493,Industrial safety engineer,Professionals,7575.0,7807.0,40-49
+26112,"In-house legal counsel (excluding judiciary, ministries and statutory boards)",Professionals,19520.0,20000.0,40-49
+21525,Instrumentation engineer,Professionals,6832.0,7007.0,40-49
+24160,Insurance underwriter,Professionals,12852.0,12912.0,40-49
+25124,Interaction designer,Professionals,12179.0,14536.0,40-49
+25232,IT infrastructure specialist,Professionals,9679.0,9870.0,40-49
+26421,Journalist,Professionals,8731.0,8734.0,40-49
+26221,Librarian,Professionals,6492.0,6512.0,40-49
+21513,Lift engineer,Professionals,5600.0,5796.0,40-49
+24211,Management consultant,Professionals,13319.0,13608.0,40-49
+21411,Manufacturing engineer,Professionals,6801.0,7197.0,40-49
+21473,Marine engineer,Professionals,6448.0,7560.0,40-49
+21714,Marine superintendent,Professionals,12744.0,12759.0,40-49
+24312,Market research professional,Professionals,10973.0,11244.0,40-49
+24313,Marketing strategy/planning professional,Professionals,12343.0,12383.0,40-49
+21492,Materials engineer,Professionals,8735.0,8735.0,40-49
+21441,Mechanical engineer,Professionals,6394.0,6800.0,40-49
+21531,Media/Broadcast engineer,Professionals,5497.0,5505.0,40-49
+21346,Medical scientist,Professionals,10250.0,10460.0,40-49
+26622,Medical social worker,Professionals,7048.0,7048.0,40-49
+26361,Minister of religion,Professionals,5600.0,5771.0,40-49
+25220,Network/Server/Applications/Computer systems administrator,Professionals,6980.0,7153.0,40-49
+22680,Occupational therapist,Professionals,7500.0,7706.0,40-49
+21212,Operations research analyst,Professionals,13493.0,13513.0,40-49
+21497,Optical engineer,Professionals,8995.0,9244.0,40-49
+24233,Personnel/Human resource officer,Professionals,5140.0,5295.0,40-49
+22621,Pharmacist (patient care),Professionals,8189.0,8270.0,40-49
+22640,Physiotherapist,Professionals,8080.0,8118.0,40-49
+24221,Policy administration professional,Professionals,6180.0,6180.0,40-49
+21415,Process engineer,Professionals,7313.0,8528.0,40-49
+21498,Procurement engineer,Professionals,7842.0,7842.0,40-49
+26541,Producer (stage/film/television/commercial/video/radio),Professionals,8341.0,8352.0,40-49
+21632,Product/Industrial designer,Professionals,6300.0,6390.0,40-49
+21412,Production engineer,Professionals,6186.0,6311.0,40-49
+24320,Public relations/Corporate communications professional,Professionals,5985.0,6103.0,40-49
+21414,Quality control/assurance engineer,Professionals,7409.0,7522.0,40-49
+21494,Quantity surveyor,Professionals,5491.0,5661.0,40-49
+22694,Radiation therapist,Professionals,7738.0,8095.0,40-49
+22200,Registered nurse and related nursing professional (excluding enrolled nurse),Professionals,6480.0,6858.0,40-49
+24291,Research officer (non-statistical),Professionals,8476.0,8479.0,40-49
+24334,Sales professional (institutional sales of financial products),Professionals,15430.0,16228.0,40-49
+24141,Securities/Finance dealer,Professionals,10040.0,10040.0,40-49
+26621,Social worker (general),Professionals,5471.0,5651.0,40-49
+25121,Software developer,Professionals,9378.0,9822.0,40-49
+21231,Statistical officer/Data analyst,Professionals,5718.0,5846.0,40-49
+25111,Systems designer/analyst,Professionals,8254.0,8363.0,40-49
+24113,Tax accountant,Professionals,12734.0,12820.0,40-49
+24331,Technical sales professional,Professionals,6029.0,6680.0,40-49
+21712,Technical superintendent,Professionals,9401.0,9851.0,40-49
+26414,Technical writer,Professionals,6457.0,6540.0,40-49
+23300,Technical/Vocational/Commercial education institute teacher/trainer,Professionals,5752.0,5792.0,40-49
+21532,Telecommunications engineer,Professionals,6630.0,6730.0,40-49
+24361,Trade broker,Professionals,13634.0,18500.0,40-49
+24240,Training/Staff development professional,Professionals,5994.0,6310.0,40-49
+24134,Treasury manager,Professionals,14262.0,14813.0,40-49
+23101,University lecturer,Professionals,12781.0,12801.0,40-49
+31211,Aeronautical engineering technician,Associate Professionals And Technicians,6268.0,6644.0,40-49
+33222,After sales adviser/Client account service executive,Associate Professionals And Technicians,5778.0,5778.0,40-49
+31152,Air-conditioning/Refrigeration engineering technician,Associate Professionals And Technicians,4007.0,4096.0,40-49
+33151,Appraiser/Valuer (excluding intangible asset valuer),Associate Professionals And Technicians,3060.0,3131.0,40-49
+31184,Architectural draughtsperson,Associate Professionals And Technicians,5001.0,5156.0,40-49
+33152,Assessor,Associate Professionals And Technicians,6117.0,6147.0,40-49
+33131,Assistant accountant,Associate Professionals And Technicians,4397.0,4500.0,40-49
+31003,Assistant electronics engineer,Associate Professionals And Technicians,3972.0,3991.0,40-49
+31006,Assistant manufacturing engineer,Associate Professionals And Technicians,3580.0,4084.0,40-49
+31004,Assistant mechanical engineer,Associate Professionals And Technicians,3934.0,4413.0,40-49
+31143,Audio/Video equipment technician,Associate Professionals And Technicians,6795.0,7068.0,40-49
+31174,Automation technician,Associate Professionals And Technicians,3351.0,4096.0,40-49
+31212,Automotive engineering technician,Associate Professionals And Technicians,3056.0,4054.0,40-49
+33221,Business development executive,Associate Professionals And Technicians,5335.0,5534.0,40-49
+33231,Buyer,Associate Professionals And Technicians,5149.0,5390.0,40-49
+34341,Chef (excluding pastry chef),Associate Professionals And Technicians,3950.0,4128.0,40-49
+31161,"Chemical engineering technician (excluding petroleum, natural gas and petrochemical)",Associate Professionals And Technicians,4651.0,6433.0,40-49
+31111,Chemistry technician,Associate Professionals And Technicians,4250.0,5080.0,40-49
+33311,Clearing/Forwarding agent,Associate Professionals And Technicians,4228.0,4627.0,40-49
+35110,Computer systems operator,Associate Professionals And Technicians,5435.0,5463.0,40-49
+33120,Credit/Loans officer,Associate Professionals And Technicians,4827.0,5010.0,40-49
+33493,Crewing executive (ship),Associate Professionals And Technicians,5043.0,5150.0,40-49
+31131,Electrical engineering technician,Associate Professionals And Technicians,3935.0,4313.0,40-49
+31141,Electronics engineering technician,Associate Professionals And Technicians,4318.0,4443.0,40-49
+32200,Enrolled/Assistant nurse (excluding registered nurse),Associate Professionals And Technicians,3809.0,3940.0,40-49
+32571,Environmental inspector (environmental public health),Associate Professionals And Technicians,9337.0,9768.0,40-49
+33494,Executive secretary,Associate Professionals And Technicians,5500.0,5541.0,40-49
+33320,Exhibition/Conference/Event planner,Associate Professionals And Technicians,4754.0,4792.0,40-49
+33160,Financial services back office administrator,Associate Professionals And Technicians,5845.0,6879.0,40-49
+31711,Fire and safety inspector,Associate Professionals And Technicians,5500.0,5552.0,40-49
+31593,Flight operations officer,Associate Professionals And Technicians,4776.0,4869.0,40-49
+31144,Instrumentation technician,Associate Professionals And Technicians,4389.0,5324.0,40-49
+33211,Insurance sales agent/broker,Associate Professionals And Technicians,8500.0,8500.0,40-49
+35121,IT infrastructure technician,Associate Professionals And Technicians,5024.0,5139.0,40-49
+35123,IT support technician,Associate Professionals And Technicians,5266.0,5404.0,40-49
+34342,Kitchen operations head/supervisor,Associate Professionals And Technicians,5065.0,5238.0,40-49
+36201,Language instructor (extracurriculum),Associate Professionals And Technicians,3984.0,4160.0,40-49
+34110,Legal associate professional,Associate Professionals And Technicians,5825.0,6015.0,40-49
+34331,Library officer,Associate Professionals And Technicians,3588.0,3593.0,40-49
+31132,Lift technician,Associate Professionals And Technicians,3658.0,4312.0,40-49
+33461,Logistics/Production planner,Associate Professionals And Technicians,5076.0,5220.0,40-49
+33491,Management executive,Associate Professionals And Technicians,4755.0,4865.0,40-49
+31171,Manufacturing engineering technician,Associate Professionals And Technicians,4946.0,5313.0,40-49
+31510,Marine engineering officer,Associate Professionals And Technicians,4569.0,5056.0,40-49
+31213,Marine surveyor (ship/nautical),Associate Professionals And Technicians,9579.0,9582.0,40-49
+31181,Mechanical draughtsperson,Associate Professionals And Technicians,3700.0,3800.0,40-49
+31151,Mechanical engineering technician,Associate Professionals And Technicians,3644.0,4280.0,40-49
+32120,Medical/Pathology laboratory technician,Associate Professionals And Technicians,6321.0,6640.0,40-49
+33225,Merchandising/Category executive,Associate Professionals And Technicians,3369.0,3372.0,40-49
+39910,Non-ordained religious associate professional,Associate Professionals And Technicians,4249.0,4275.0,40-49
+32572,Occupational health and safety inspector,Associate Professionals And Technicians,5500.0,5664.0,40-49
+33224,Online sales channel executive,Associate Professionals And Technicians,4046.0,4050.0,40-49
+33492,Operations officer (administrative),Associate Professionals And Technicians,4553.0,4700.0,40-49
+32540,Optician,Associate Professionals And Technicians,3971.0,4457.0,40-49
+32591,Paramedic,Associate Professionals And Technicians,3392.0,4362.0,40-49
+32130,Pharmacy technician,Associate Professionals And Technicians,4332.0,4414.0,40-49
+34223,Physical fitness instructor,Associate Professionals And Technicians,2900.0,3664.0,40-49
+31574,Port/Shipping operations supervisor,Associate Professionals And Technicians,5639.0,6138.0,40-49
+31601,Premises/Facilities maintenance officer,Associate Professionals And Technicians,4277.0,4434.0,40-49
+36100,Preschool education teacher,Associate Professionals And Technicians,4200.0,4311.0,40-49
+31173,Process engineering technician,Associate Professionals And Technicians,3001.0,3007.0,40-49
+31172,Production engineering technician,Associate Professionals And Technicians,3490.0,4146.0,40-49
+33232,Purchasing agent,Associate Professionals And Technicians,4338.0,4443.0,40-49
+31175,Quality assurance technician,Associate Professionals And Technicians,4252.0,4964.0,40-49
+36991,Relief teacher,Associate Professionals And Technicians,4550.0,4550.0,40-49
+31124,Resident technical officer,Associate Professionals And Technicians,3110.0,3383.0,40-49
+31597,Road transport operations officer,Associate Professionals And Technicians,3328.0,4214.0,40-49
+31573,Road transport supervisor,Associate Professionals And Technicians,3081.0,3786.0,40-49
+31214,Rolling stock engineering technician,Associate Professionals And Technicians,3076.0,3431.0,40-49
+31720,Safety inspector (vehicles/processes/products),Associate Professionals And Technicians,3697.0,4505.0,40-49
+31142,Semi-conductor technician,Associate Professionals And Technicians,3637.0,5817.0,40-49
+33312,Shipping agent/Boarding officer,Associate Professionals And Technicians,4144.0,4242.0,40-49
+34122,Social work associate,Associate Professionals And Technicians,4851.0,4891.0,40-49
+33133,Tax associate professional,Associate Professionals And Technicians,4175.0,4244.0,40-49
+35220,Telecommunications engineering technician,Associate Professionals And Technicians,3432.0,3560.0,40-49
+31596,Train operations officer,Associate Professionals And Technicians,3394.0,4028.0,40-49
+43121,Bank operations clerk,Clerical Support Workers,5847.0,5987.0,40-49
+42111,Bank teller,Clerical Support Workers,4580.0,4640.0,40-49
+42141,Bill collector,Clerical Support Workers,3786.0,3786.0,40-49
+43115,Billing clerk,Clerical Support Workers,3501.0,3562.0,40-49
+43111,Bookkeeper,Clerical Support Workers,3015.0,3093.0,40-49
+42246,Contact centre information clerk,Clerical Support Workers,3553.0,3714.0,40-49
+42245,Customer service officer/clerk,Clerical Support Workers,3611.0,3710.0,40-49
+41320,Data entry clerk,Clerical Support Workers,2257.0,2305.0,40-49
+43142,Enumerator/Market research interviewer,Clerical Support Workers,3047.0,3075.0,40-49
+42242,Hotel receptionist,Clerical Support Workers,3092.0,3478.0,40-49
+43122,Insurance/Underwriting clerk,Clerical Support Workers,5270.0,5379.0,40-49
+43232,Land transport clerk,Clerical Support Workers,2692.0,2925.0,40-49
+43112,Ledger/Accounts clerk,Clerical Support Workers,3619.0,3700.0,40-49
+44170,Legal clerk,Clerical Support Workers,5064.0,5064.0,40-49
+44110,Library clerk,Clerical Support Workers,2580.0,2580.0,40-49
+43221,Material planning clerk,Clerical Support Workers,4700.0,4720.0,40-49
+42243,Medical/Dental receptionist,Clerical Support Workers,3097.0,3128.0,40-49
+42113,Money changer,Clerical Support Workers,3602.0,3602.0,40-49
+41101,Office clerk,Clerical Support Workers,2500.0,2540.0,40-49
+40000,Office supervisor,Clerical Support Workers,3848.0,4038.0,40-49
+42244,Passenger services agent,Clerical Support Workers,3419.0,3419.0,40-49
+43114,Payroll/Wages clerk,Clerical Support Workers,4176.0,4254.0,40-49
+41102,Personnel/Human resource clerk,Clerical Support Workers,2645.0,2700.0,40-49
+43116,Procurement/Purchasing clerk,Clerical Support Workers,2905.0,3000.0,40-49
+43222,Production planning clerk,Clerical Support Workers,3702.0,3890.0,40-49
+42241,Receptionist (general),Clerical Support Workers,2994.0,3050.0,40-49
+41201,Secretary,Clerical Support Workers,4761.0,4806.0,40-49
+43231,Shipping clerk,Clerical Support Workers,3889.0,3954.0,40-49
+43211,Stock records clerk,Clerical Support Workers,2874.0,2972.0,40-49
+43212,Storekeeper,Clerical Support Workers,2656.0,2824.0,40-49
+42210,Travel consultant/reservation executive,Clerical Support Workers,4341.0,4371.0,40-49
+51322,Barista,Services And Sales Workers,2191.0,2538.0,40-49
+51421,Beautician,Services And Sales Workers,2100.0,2657.0,40-49
+51702,Bookmaker/Croupier/Casino dealer and related gaming worker,Services And Sales Workers,3922.0,4035.0,40-49
+51112,Cabin attendant/steward,Services And Sales Workers,5319.0,5323.0,40-49
+51311,Captain waiter/Waiter supervisor,Services And Sales Workers,2669.0,2943.0,40-49
+52302,Cashier (general),Services And Sales Workers,2300.0,2513.0,40-49
+51111,Chief steward,Services And Sales Workers,6674.0,6674.0,40-49
+53113,Child/After school care centre worker,Services And Sales Workers,2910.0,2910.0,40-49
+51201,Cook,Services And Sales Workers,2379.0,2600.0,40-49
+52492,Food service counter attendant,Services And Sales Workers,1955.0,2436.0,40-49
+51411,Hair stylist/Hairdresser,Services And Sales Workers,1577.0,1600.0,40-49
+53201,Healthcare assistant,Services And Sales Workers,2539.0,2674.0,40-49
+51501,Housekeeper (hotel and related establishment),Services And Sales Workers,4500.0,4732.0,40-49
+54144,Private security officer,Services And Sales Workers,2870.0,3090.0,40-49
+51121,Rail station service assistant,Services And Sales Workers,2985.0,3527.0,40-49
+52421,Sales demonstrator,Services And Sales Workers,1825.0,2200.0,40-49
+52201,Sales supervisor,Services And Sales Workers,3040.0,3310.0,40-49
+52422,Salesperson (door-to-door),Services And Sales Workers,2900.0,3709.0,40-49
+54142,Security supervisor,Services And Sales Workers,3406.0,3602.0,40-49
+51202,Senior cook,Services And Sales Workers,2765.0,2832.0,40-49
+54143,Senior private security officer,Services And Sales Workers,3170.0,3352.0,40-49
+54141,Senior security supervisor,Services And Sales Workers,3770.0,4061.0,40-49
+52202,Shop sales assistant,Services And Sales Workers,2332.0,2566.0,40-49
+53120,Teacher aide,Services And Sales Workers,3439.0,3484.0,40-49
+51312,Waiter,Services And Sales Workers,1600.0,1665.0,40-49
+72310,Automotive mechanic,Craftsmen And Related Trades Workers,2985.0,3200.0,40-49
+75121,Baker,Craftsmen And Related Trades Workers,2215.0,2492.0,40-49
+74122,Electrical lift/escalator and related equipment fitter,Craftsmen And Related Trades Workers,3889.0,4472.0,40-49
+75440,Fumigator and related pest/weed controller,Craftsmen And Related Trades Workers,2353.0,2500.0,40-49
+71000,Supervisor/General foreman (building and related trades),Craftsmen And Related Trades Workers,1962.0,2000.0,40-49
+75000,Supervisor/General foreman (food processing/woodworking/garment/leather and related trades),Craftsmen And Related Trades Workers,2915.0,3070.0,40-49
+72000,Supervisor/General foreman (metal/machinery and related trades),Craftsmen And Related Trades Workers,4380.0,4654.0,40-49
+73000,Supervisor/General foreman (precision/handicraft/printing and related trades),Craftsmen And Related Trades Workers,3947.0,4039.0,40-49
+83311,Bus driver,Plant And Machine Operators And Assemblers,2447.0,3862.0,40-49
+83222,Chauffeur,Plant And Machine Operators And Assemblers,2864.0,3101.0,40-49
+83431,Crane/Hoist operator (excluding port),Plant And Machine Operators And Assemblers,4066.0,5550.0,40-49
+82122,Electronic equipment/component assembler,Plant And Machine Operators And Assemblers,2128.0,2500.0,40-49
+83441,Fork lift truck operator,Plant And Machine Operators And Assemblers,2512.0,2738.0,40-49
+83321,Lorry driver,Plant And Machine Operators And Assemblers,2100.0,2432.0,40-49
+82132,Mechanical products quality checker/tester,Plant And Machine Operators And Assemblers,2236.0,2771.0,40-49
+81251,Metalworking machine setter-operator,Plant And Machine Operators And Assemblers,3015.0,3826.0,40-49
+83211,Motorcycle delivery worker,Plant And Machine Operators And Assemblers,2045.0,2240.0,40-49
+81000,Stationary plant/machine supervisor/general foreman,Plant And Machine Operators And Assemblers,4190.0,4600.0,40-49
+83322,Trailer-truck driver,Plant And Machine Operators And Assemblers,2000.0,3143.0,40-49
+83110,Train operator,Plant And Machine Operators And Assemblers,2618.0,3175.0,40-49
+83223,Van driver,Plant And Machine Operators And Assemblers,2251.0,2400.0,40-49
+83324,Waste truck driver,Plant And Machine Operators And Assemblers,2870.0,4590.0,40-49
+91000,Cleaning supervisor,"Cleaners, Labourers And Related Workers",2354.0,2455.0,40-49
+91153,Dishwasher,"Cleaners, Labourers And Related Workers",1731.0,1800.0,40-49
+94103,Fast food preparer,"Cleaners, Labourers And Related Workers",1901.0,2408.0,40-49
+91151,Food and beverage establishment general cleaner,"Cleaners, Labourers And Related Workers",1600.0,1711.0,40-49
+94102,Food/Drink stall assistant,"Cleaners, Labourers And Related Workers",1600.0,1650.0,40-49
+96101,General waste collection/recycling/material recovery worker,"Cleaners, Labourers And Related Workers",2420.0,3415.0,40-49
+93201,Hand packer,"Cleaners, Labourers And Related Workers",1950.0,2050.0,40-49
+91121,Housekeeping/Linen room attendant,"Cleaners, Labourers And Related Workers",2104.0,2190.0,40-49
+94101,Kitchen assistant,"Cleaners, Labourers And Related Workers",1947.0,2120.0,40-49
+92142,Landscape worker,"Cleaners, Labourers And Related Workers",1829.0,1850.0,40-49
+96293,Odd job person,"Cleaners, Labourers And Related Workers",1600.0,1600.0,40-49
+91131,Office/Commercial/Industrial establishment indoor cleaner,"Cleaners, Labourers And Related Workers",1826.0,1910.0,40-49
+91133,Office/Commercial/Industrial establishment multi-skilled cleaner cum machine operator,"Cleaners, Labourers And Related Workers",2325.0,2460.0,40-49
+91132,Office/Commercial/Industrial establishment outdoor cleaner,"Cleaners, Labourers And Related Workers",2060.0,2308.0,40-49
+96251,Office/Library attendant,"Cleaners, Labourers And Related Workers",3122.0,3138.0,40-49
+91161,Residential/Open areas general cleaner,"Cleaners, Labourers And Related Workers",1910.0,2095.0,40-49
+91152,Table-top cleaner,"Cleaners, Labourers And Related Workers",1600.0,1800.0,40-49
+93334,Warehouse worker,"Cleaners, Labourers And Related Workers",2457.0,2718.0,40-49
+12112,Administration manager,Managers,9019.0,9140.0,50-59
+12221,Advertising/Public relations manager,Managers,8030.0,8483.0,50-59
+13430,Aged care services manager,Managers,7799.0,8075.0,50-59
+12113,Audit manager,Managers,12927.0,13147.0,50-59
+12111,Budgeting/Financial accounting manager,Managers,11365.0,11678.0,50-59
+12212,Business development manager,Managers,13122.0,13520.0,50-59
+14321,Casino operations manager,Managers,8092.0,8092.0,50-59
+13301,Chief information officer/Chief technology officer/Chief information security officer,Managers,18899.0,19260.0,50-59
+11203,Chief operating officer/General manager,Managers,16585.0,17000.0,50-59
+12193,Cleaning operations manager,Managers,3982.0,5025.0,50-59
+11202,Company director,Managers,15000.0,15321.0,50-59
+13230,Construction manager,Managers,6422.0,6950.0,50-59
+12241,Customer service manager,Managers,9573.0,10015.0,50-59
+13463,Financial risk manager,Managers,15548.0,16054.0,50-59
+13461,Financial services manager,Managers,16150.0,16300.0,50-59
+14123,Food and beverage operations manager,Managers,4355.0,4475.0,50-59
+13420,Health services manager,Managers,11116.0,11180.0,50-59
+14110,Hotel operations/Lodging services manager,Managers,6000.0,6038.0,50-59
+13304,ICT service manager,Managers,10737.0,10826.0,50-59
+13462,Insurance services manager,Managers,16000.0,16000.0,50-59
+11201,Managing director/Chief executive officer,Managers,15021.0,16000.0,50-59
+13210,Manufacturing manager,Managers,7500.0,8038.0,50-59
+12222,Marketing manager,Managers,12367.0,12728.0,50-59
+13493,Media/Broadcast manager,Managers,8813.0,8820.0,50-59
+12214,Merchandising/Category manager,Managers,10760.0,10958.0,50-59
+13303,Network/Communications/Infrastructure manager,Managers,11904.0,11940.0,50-59
+12121,Personnel/Human resource manager,Managers,10789.0,11067.0,50-59
+12131,Policy manager,Managers,14423.0,14423.0,50-59
+13245,Port/Shipping operations manager,Managers,11830.0,11950.0,50-59
+12191,Premises/Facilities maintenance manager (excluding building security),Managers,8859.0,9020.0,50-59
+13410,Preschool education/Early intervention centre manager,Managers,8348.0,8471.0,50-59
+13242,Procurement/Purchasing manager,Managers,9369.0,9777.0,50-59
+13292,Quality control/assurance manager,Managers,9876.0,10364.0,50-59
+12213,Regional sales manager,Managers,14057.0,14700.0,50-59
+12230,Research and development manager,Managers,14846.0,15430.0,50-59
+14121,Restaurant manager,Managers,3888.0,4262.0,50-59
+14201,Retail manager,Managers,5900.0,6256.0,50-59
+12133,Risk management manager,Managers,18803.0,20000.0,50-59
+12211,Sales manager,Managers,10627.0,11200.0,50-59
+13451,School principal,Managers,7420.0,7617.0,50-59
+12194,Security manager,Managers,9226.0,9226.0,50-59
+13441,Social services manager,Managers,8355.0,8590.0,50-59
+13302,Software and applications manager,Managers,13202.0,13538.0,50-59
+14310,Sports centre manager,Managers,7955.0,8276.0,50-59
+12132,Strategic planning manager,Managers,11768.0,12017.0,50-59
+13241,Supply and distribution/Logistics/Warehousing manager,Managers,9287.0,9695.0,50-59
+13291,Technical/Engineering services manager (excluding transport),Managers,10842.0,11181.0,50-59
+12123,Training manager,Managers,9521.0,9670.0,50-59
+13243,Transport/Technical operations manager (excluding port and shipping operations),Managers,6300.0,6395.0,50-59
+14202,Wholesale trade manager,Managers,12860.0,12925.0,50-59
+24111,Accountant (excluding tax accountant),Professionals,6300.0,6455.0,50-59
+21213,Actuary,Professionals,7277.0,7373.0,50-59
+26111,Advocate/Solicitor (practising),Professionals,11185.0,11243.0,50-59
+21471,Aeronautical engineer,Professionals,8011.0,8059.0,50-59
+21443,Air-conditioning/Refrigeration engineer,Professionals,7202.0,7300.0,50-59
+25141,Applications/Systems programmer,Professionals,9130.0,9448.0,50-59
+24112,Auditor (accounting),Professionals,6333.0,6554.0,50-59
+21413,Automation engineer,Professionals,17049.0,17049.0,50-59
+21311,Biologist,Professionals,9682.0,11812.0,50-59
+21610,Building architect,Professionals,8000.0,8450.0,50-59
+21422,Building construction engineer,Professionals,6389.0,7100.0,50-59
+24212,Business consultant,Professionals,9815.0,10019.0,50-59
+24122,Business valuer,Professionals,20000.0,20000.0,50-59
+24213,Business/Financial project management professional,Professionals,8048.0,9130.0,50-59
+21451,Chemical engineer (excluding petroleum and petrochemical),Professionals,6744.0,7379.0,50-59
+21452,Chemical engineer (petroleum),Professionals,10181.0,10225.0,50-59
+21130,Chemist,Professionals,10117.0,10558.0,50-59
+21421,Civil engineer,Professionals,6067.0,6362.0,50-59
+21721,Commercial airline pilot,Professionals,20000.0,20000.0,50-59
+24132,Compliance officer/Risk analyst (financial),Professionals,12506.0,14397.0,50-59
+21522,Computer engineer,Professionals,8037.0,8231.0,50-59
+25241,Cyber risk specialist,Professionals,14570.0,14942.0,50-59
+21222,Data scientist,Professionals,11371.0,13186.0,50-59
+25125,DevOps engineer,Professionals,8408.0,8492.0,50-59
+24314,Digital marketing professional,Professionals,6193.0,6736.0,50-59
+26422,Editor (news/periodicals),Professionals,13982.0,13982.0,50-59
+26544,Editor (radio/television/video),Professionals,7618.0,7624.0,50-59
+21511,Electrical engineer,Professionals,6218.0,6733.0,50-59
+21521,Electronics engineer,Professionals,8522.0,9059.0,50-59
+21526,Embedded systems engineer,Professionals,9003.0,9120.0,50-59
+25113,Enterprise/Solution/Software architect,Professionals,13834.0,13936.0,50-59
+24131,Financial analyst,Professionals,10418.0,10789.0,50-59
+24121,Financial/Investment adviser,Professionals,15000.0,17403.0,50-59
+21723,Flying instructor (excluding air force),Professionals,30000.0,30000.0,50-59
+24133,Fund/Portfolio manager,Professionals,19880.0,20000.0,50-59
+22110,General practitioner/Physician,Professionals,14991.0,17048.0,50-59
+21661,Graphic designer,Professionals,5211.0,5241.0,50-59
+24231,Human resource consultant (excluding executive search consultant),Professionals,7478.0,7838.0,50-59
+25112,ICT business process consultant/Business analyst,Professionals,10500.0,10666.0,50-59
+25151,ICT quality assurance specialist,Professionals,8163.0,9219.0,50-59
+24333,ICT sales and services professional,Professionals,15952.0,16925.0,50-59
+21442,Industrial machinery/tools engineer,Professionals,5880.0,6186.0,50-59
+21493,Industrial safety engineer,Professionals,8230.0,8500.0,50-59
+26112,"In-house legal counsel (excluding judiciary, ministries and statutory boards)",Professionals,19875.0,20000.0,50-59
+21525,Instrumentation engineer,Professionals,7866.0,7961.0,50-59
+24160,Insurance underwriter,Professionals,11069.0,11069.0,50-59
+25124,Interaction designer,Professionals,12111.0,13610.0,50-59
+25232,IT infrastructure specialist,Professionals,9089.0,9294.0,50-59
+26421,Journalist,Professionals,12391.0,12395.0,50-59
+21513,Lift engineer,Professionals,5187.0,5712.0,50-59
+24211,Management consultant,Professionals,16479.0,16528.0,50-59
+21411,Manufacturing engineer,Professionals,7201.0,7833.0,50-59
+21473,Marine engineer,Professionals,6447.0,7034.0,50-59
+21714,Marine superintendent,Professionals,14964.0,15000.0,50-59
+24312,Market research professional,Professionals,8584.0,8748.0,50-59
+21492,Materials engineer,Professionals,9531.0,9531.0,50-59
+21441,Mechanical engineer,Professionals,6635.0,7061.0,50-59
+21531,Media/Broadcast engineer,Professionals,6820.0,6830.0,50-59
+26361,Minister of religion,Professionals,5970.0,6006.0,50-59
+25220,Network/Server/Applications/Computer systems administrator,Professionals,6950.0,7208.0,50-59
+22631,Occupational health and safety professional,Professionals,5708.0,5800.0,50-59
+21212,Operations research analyst,Professionals,15733.0,15778.0,50-59
+21497,Optical engineer,Professionals,12899.0,12899.0,50-59
+24233,Personnel/Human resource officer,Professionals,4738.0,4810.0,50-59
+22621,Pharmacist (patient care),Professionals,8428.0,8490.0,50-59
+21415,Process engineer,Professionals,6342.0,6367.0,50-59
+21498,Procurement engineer,Professionals,9570.0,9570.0,50-59
+26541,Producer (stage/film/television/commercial/video/radio),Professionals,9817.0,9817.0,50-59
+21412,Production engineer,Professionals,7160.0,7451.0,50-59
+24320,Public relations/Corporate communications professional,Professionals,6176.0,6262.0,50-59
+21414,Quality control/assurance engineer,Professionals,7509.0,7625.0,50-59
+21494,Quantity surveyor,Professionals,4543.0,4750.0,50-59
+22694,Radiation therapist,Professionals,9250.0,9509.0,50-59
+22200,Registered nurse and related nursing professional (excluding enrolled nurse),Professionals,7160.0,7564.0,50-59
+24291,Research officer (non-statistical),Professionals,7831.0,7837.0,50-59
+24334,Sales professional (institutional sales of financial products),Professionals,13439.0,15021.0,50-59
+24141,Securities/Finance dealer,Professionals,7965.0,7965.0,50-59
+26621,Social worker (general),Professionals,5310.0,5335.0,50-59
+25121,Software developer,Professionals,9462.0,9765.0,50-59
+21231,Statistical officer/Data analyst,Professionals,5323.0,5552.0,50-59
+25111,Systems designer/analyst,Professionals,8831.0,9154.0,50-59
+24113,Tax accountant,Professionals,12964.0,13175.0,50-59
+24331,Technical sales professional,Professionals,7184.0,7210.0,50-59
+21712,Technical superintendent,Professionals,9379.0,9379.0,50-59
+23300,Technical/Vocational/Commercial education institute teacher/trainer,Professionals,6114.0,6220.0,50-59
+21532,Telecommunications engineer,Professionals,7170.0,7170.0,50-59
+22301,Traditional Chinese medicine practitioner,Professionals,3837.0,4080.0,50-59
+24240,Training/Staff development professional,Professionals,6616.0,6731.0,50-59
+24134,Treasury manager,Professionals,12908.0,14576.0,50-59
+23101,University lecturer,Professionals,13995.0,14039.0,50-59
+31211,Aeronautical engineering technician,Associate Professionals And Technicians,5455.0,5721.0,50-59
+33222,After sales adviser/Client account service executive,Associate Professionals And Technicians,4887.0,4887.0,50-59
+31152,Air-conditioning/Refrigeration engineering technician,Associate Professionals And Technicians,4217.0,4377.0,50-59
+33151,Appraiser/Valuer (excluding intangible asset valuer),Associate Professionals And Technicians,2785.0,3072.0,50-59
+31184,Architectural draughtsperson,Associate Professionals And Technicians,4600.0,4700.0,50-59
+33152,Assessor,Associate Professionals And Technicians,5388.0,5533.0,50-59
+33131,Assistant accountant,Associate Professionals And Technicians,4317.0,4429.0,50-59
+31006,Assistant manufacturing engineer,Associate Professionals And Technicians,4170.0,4560.0,50-59
+31004,Assistant mechanical engineer,Associate Professionals And Technicians,4259.0,4613.0,50-59
+31174,Automation technician,Associate Professionals And Technicians,2984.0,4149.0,50-59
+31212,Automotive engineering technician,Associate Professionals And Technicians,3080.0,3766.0,50-59
+33221,Business development executive,Associate Professionals And Technicians,5038.0,5200.0,50-59
+33231,Buyer,Associate Professionals And Technicians,4876.0,4889.0,50-59
+34341,Chef (excluding pastry chef),Associate Professionals And Technicians,3470.0,3698.0,50-59
+31161,"Chemical engineering technician (excluding petroleum, natural gas and petrochemical)",Associate Professionals And Technicians,5102.0,6496.0,50-59
+31111,Chemistry technician,Associate Professionals And Technicians,4961.0,5200.0,50-59
+31183,Civil/Structural engineering draughtsperson,Associate Professionals And Technicians,5714.0,6050.0,50-59
+33311,Clearing/Forwarding agent,Associate Professionals And Technicians,4223.0,4390.0,50-59
+35110,Computer systems operator,Associate Professionals And Technicians,4192.0,4231.0,50-59
+33120,Credit/Loans officer,Associate Professionals And Technicians,4827.0,4827.0,50-59
+31131,Electrical engineering technician,Associate Professionals And Technicians,4301.0,4625.0,50-59
+31182,Electrical/Electronics draughtsperson,Associate Professionals And Technicians,4211.0,4295.0,50-59
+31141,Electronics engineering technician,Associate Professionals And Technicians,3898.0,3959.0,50-59
+32200,Enrolled/Assistant nurse (excluding registered nurse),Associate Professionals And Technicians,3990.0,4160.0,50-59
+33494,Executive secretary,Associate Professionals And Technicians,5500.0,5820.0,50-59
+33160,Financial services back office administrator,Associate Professionals And Technicians,5845.0,6418.0,50-59
+31711,Fire and safety inspector,Associate Professionals And Technicians,5700.0,5992.0,50-59
+31593,Flight operations officer,Associate Professionals And Technicians,4614.0,4995.0,50-59
+31144,Instrumentation technician,Associate Professionals And Technicians,4772.0,5500.0,50-59
+35121,IT infrastructure technician,Associate Professionals And Technicians,4727.0,4727.0,50-59
+35123,IT support technician,Associate Professionals And Technicians,5392.0,5520.0,50-59
+34342,Kitchen operations head/supervisor,Associate Professionals And Technicians,4388.0,4556.0,50-59
+31123,Land surveying technician,Associate Professionals And Technicians,2936.0,3065.0,50-59
+36201,Language instructor (extracurriculum),Associate Professionals And Technicians,4112.0,4200.0,50-59
+34110,Legal associate professional,Associate Professionals And Technicians,5797.0,6459.0,50-59
+34331,Library officer,Associate Professionals And Technicians,3886.0,3931.0,50-59
+31132,Lift technician,Associate Professionals And Technicians,4402.0,4976.0,50-59
+33461,Logistics/Production planner,Associate Professionals And Technicians,4297.0,4460.0,50-59
+31153,Machining/Tooling technician,Associate Professionals And Technicians,3000.0,3860.0,50-59
+33491,Management executive,Associate Professionals And Technicians,4565.0,4679.0,50-59
+31171,Manufacturing engineering technician,Associate Professionals And Technicians,4686.0,5728.0,50-59
+31181,Mechanical draughtsperson,Associate Professionals And Technicians,4252.0,4252.0,50-59
+31151,Mechanical engineering technician,Associate Professionals And Technicians,3612.0,4142.0,50-59
+32120,Medical/Pathology laboratory technician,Associate Professionals And Technicians,6286.0,6447.0,50-59
+33225,Merchandising/Category executive,Associate Professionals And Technicians,2922.0,3110.0,50-59
+39910,Non-ordained religious associate professional,Associate Professionals And Technicians,4796.0,4847.0,50-59
+32572,Occupational health and safety inspector,Associate Professionals And Technicians,5259.0,5309.0,50-59
+33492,Operations officer (administrative),Associate Professionals And Technicians,3925.0,4100.0,50-59
+32540,Optician,Associate Professionals And Technicians,3937.0,4400.0,50-59
+31574,Port/Shipping operations supervisor,Associate Professionals And Technicians,5540.0,5970.0,50-59
+31601,Premises/Facilities maintenance officer,Associate Professionals And Technicians,4019.0,4215.0,50-59
+36100,Preschool education teacher,Associate Professionals And Technicians,4240.0,4330.0,50-59
+31173,Process engineering technician,Associate Professionals And Technicians,3176.0,3223.0,50-59
+31172,Production engineering technician,Associate Professionals And Technicians,2934.0,3274.0,50-59
+33232,Purchasing agent,Associate Professionals And Technicians,4000.0,4062.0,50-59
+31175,Quality assurance technician,Associate Professionals And Technicians,3262.0,3639.0,50-59
+31124,Resident technical officer,Associate Professionals And Technicians,4012.0,4300.0,50-59
+31597,Road transport operations officer,Associate Professionals And Technicians,3020.0,3835.0,50-59
+31573,Road transport supervisor,Associate Professionals And Technicians,3282.0,3888.0,50-59
+31214,Rolling stock engineering technician,Associate Professionals And Technicians,3496.0,3888.0,50-59
+31720,Safety inspector (vehicles/processes/products),Associate Professionals And Technicians,3687.0,4363.0,50-59
+31142,Semi-conductor technician,Associate Professionals And Technicians,3637.0,5703.0,50-59
+34122,Social work associate,Associate Professionals And Technicians,4195.0,4195.0,50-59
+33133,Tax associate professional,Associate Professionals And Technicians,3700.0,3825.0,50-59
+31596,Train operations officer,Associate Professionals And Technicians,3692.0,4335.0,50-59
+43233,Air transport clerk,Clerical Support Workers,3071.0,3103.0,50-59
+43121,Bank operations clerk,Clerical Support Workers,5201.0,5260.0,50-59
+42111,Bank teller,Clerical Support Workers,4597.0,4692.0,50-59
+43115,Billing clerk,Clerical Support Workers,3251.0,3328.0,50-59
+43111,Bookkeeper,Clerical Support Workers,3240.0,3240.0,50-59
+42246,Contact centre information clerk,Clerical Support Workers,3181.0,3225.0,50-59
+42245,Customer service officer/clerk,Clerical Support Workers,3329.0,3485.0,50-59
+41320,Data entry clerk,Clerical Support Workers,2179.0,2243.0,50-59
+43151,Data processing control clerk,Clerical Support Workers,3299.0,3401.0,50-59
+43142,Enumerator/Market research interviewer,Clerical Support Workers,3047.0,3075.0,50-59
+42247,Hotel executive,Clerical Support Workers,2477.0,2598.0,50-59
+42242,Hotel receptionist,Clerical Support Workers,2682.0,3125.0,50-59
+43122,Insurance/Underwriting clerk,Clerical Support Workers,4308.0,4335.0,50-59
+43232,Land transport clerk,Clerical Support Workers,2850.0,3520.0,50-59
+43112,Ledger/Accounts clerk,Clerical Support Workers,3350.0,3423.0,50-59
+44170,Legal clerk,Clerical Support Workers,4800.0,5000.0,50-59
+44110,Library clerk,Clerical Support Workers,2580.0,2580.0,50-59
+43221,Material planning clerk,Clerical Support Workers,4125.0,4166.0,50-59
+42243,Medical/Dental receptionist,Clerical Support Workers,3076.0,3111.0,50-59
+41101,Office clerk,Clerical Support Workers,2459.0,2500.0,50-59
+40000,Office supervisor,Clerical Support Workers,3593.0,3792.0,50-59
+42244,Passenger services agent,Clerical Support Workers,3516.0,3516.0,50-59
+43114,Payroll/Wages clerk,Clerical Support Workers,4023.0,4200.0,50-59
+41102,Personnel/Human resource clerk,Clerical Support Workers,2713.0,2800.0,50-59
+43116,Procurement/Purchasing clerk,Clerical Support Workers,2684.0,2849.0,50-59
+43222,Production planning clerk,Clerical Support Workers,2534.0,2656.0,50-59
+42241,Receptionist (general),Clerical Support Workers,2902.0,3013.0,50-59
+41201,Secretary,Clerical Support Workers,5000.0,5030.0,50-59
+43231,Shipping clerk,Clerical Support Workers,3571.0,3622.0,50-59
+43211,Stock records clerk,Clerical Support Workers,2543.0,2605.0,50-59
+43212,Storekeeper,Clerical Support Workers,2500.0,2611.0,50-59
+42210,Travel consultant/reservation executive,Clerical Support Workers,4100.0,4105.0,50-59
+51322,Barista,Services And Sales Workers,2120.0,2337.0,50-59
+51421,Beautician,Services And Sales Workers,1600.0,1704.0,50-59
+51702,Bookmaker/Croupier/Casino dealer and related gaming worker,Services And Sales Workers,3861.0,3969.0,50-59
+51112,Cabin attendant/steward,Services And Sales Workers,6057.0,6062.0,50-59
+51311,Captain waiter/Waiter supervisor,Services And Sales Workers,2599.0,2814.0,50-59
+52302,Cashier (general),Services And Sales Workers,2300.0,2508.0,50-59
+51111,Chief steward,Services And Sales Workers,7648.0,7648.0,50-59
+53113,Child/After school care centre worker,Services And Sales Workers,2225.0,2290.0,50-59
+51201,Cook,Services And Sales Workers,2000.0,2080.0,50-59
+51950,Driving instructor/tester,Services And Sales Workers,3946.0,4020.0,50-59
+52492,Food service counter attendant,Services And Sales Workers,1973.0,2437.0,50-59
+51411,Hair stylist/Hairdresser,Services And Sales Workers,1577.0,1600.0,50-59
+53201,Healthcare assistant,Services And Sales Workers,2395.0,2417.0,50-59
+51502,House steward,Services And Sales Workers,3420.0,3493.0,50-59
+51501,Housekeeper (hotel and related establishment),Services And Sales Workers,3108.0,3201.0,50-59
+54144,Private security officer,Services And Sales Workers,2870.0,3030.0,50-59
+51121,Rail station service assistant,Services And Sales Workers,3225.0,3885.0,50-59
+52421,Sales demonstrator,Services And Sales Workers,1780.0,2175.0,50-59
+52201,Sales supervisor,Services And Sales Workers,2941.0,3165.0,50-59
+52422,Salesperson (door-to-door),Services And Sales Workers,2223.0,2435.0,50-59
+54142,Security supervisor,Services And Sales Workers,3191.0,3470.0,50-59
+51202,Senior cook,Services And Sales Workers,2400.0,2594.0,50-59
+54143,Senior private security officer,Services And Sales Workers,3170.0,3333.0,50-59
+54141,Senior security supervisor,Services And Sales Workers,3470.0,3741.0,50-59
+52202,Shop sales assistant,Services And Sales Workers,2138.0,2375.0,50-59
+53120,Teacher aide,Services And Sales Workers,3100.0,3140.0,50-59
+51312,Waiter,Services And Sales Workers,1579.0,1605.0,50-59
+61133,Gardener/Horticultural worker,Agricultural And Fishery Workers,1850.0,1900.0,50-59
+61131,Landscape/Plant nursery supervisor,Agricultural And Fishery Workers,1600.0,1610.0,50-59
+72310,Automotive mechanic,Craftsmen And Related Trades Workers,2975.0,3130.0,50-59
+75121,Baker,Craftsmen And Related Trades Workers,1998.0,2500.0,50-59
+71331,Building maintenance worker,Craftsmen And Related Trades Workers,2706.0,2909.0,50-59
+75110,Butcher/Fishmonger and related food preparer,Craftsmen And Related Trades Workers,2763.0,2780.0,50-59
+71151,Carpenter,Craftsmen And Related Trades Workers,1600.0,1615.0,50-59
+74110,Electrician,Craftsmen And Related Trades Workers,2100.0,2355.0,50-59
+71220,Floor/Wall tiler,Craftsmen And Related Trades Workers,1600.0,1600.0,50-59
+75440,Fumigator and related pest/weed controller,Craftsmen And Related Trades Workers,2291.0,2402.0,50-59
+73113,Medical device assembler/repairer,Craftsmen And Related Trades Workers,2063.0,2631.0,50-59
+71262,Pipe fitter,Craftsmen And Related Trades Workers,1700.0,1700.0,50-59
+71000,Supervisor/General foreman (building and related trades),Craftsmen And Related Trades Workers,2000.0,2100.0,50-59
+74002,"Supervisor/General foreman (electrical/electronic trades, excluding lift)",Craftsmen And Related Trades Workers,3826.0,4047.0,50-59
+75000,Supervisor/General foreman (food processing/woodworking/garment/leather and related trades),Craftsmen And Related Trades Workers,3078.0,3349.0,50-59
+72000,Supervisor/General foreman (metal/machinery and related trades),Craftsmen And Related Trades Workers,4078.0,4400.0,50-59
+73000,Supervisor/General foreman (precision/handicraft/printing and related trades),Craftsmen And Related Trades Workers,3768.0,3849.0,50-59
+83492,Airport mobile equipment operator,Plant And Machine Operators And Assemblers,3282.0,3307.0,50-59
+83311,Bus driver,Plant And Machine Operators And Assemblers,2598.0,4036.0,50-59
+83222,Chauffeur,Plant And Machine Operators And Assemblers,2730.0,3000.0,50-59
+83432,Crane operator (on-site),Plant And Machine Operators And Assemblers,2999.0,2999.0,50-59
+83431,Crane/Hoist operator (excluding port),Plant And Machine Operators And Assemblers,4198.0,5682.0,50-59
+81602,Dairy/Confectionery products machine operator,Plant And Machine Operators And Assemblers,2570.0,3277.0,50-59
+82121,Electrical equipment/component assembler,Plant And Machine Operators And Assemblers,2276.0,2402.0,50-59
+82131,Electrical/Electronic products quality checker/tester,Plant And Machine Operators And Assemblers,2226.0,2334.0,50-59
+82122,Electronic equipment/component assembler,Plant And Machine Operators And Assemblers,1862.0,2248.0,50-59
+83441,Fork lift truck operator,Plant And Machine Operators And Assemblers,2510.0,2880.0,50-59
+83321,Lorry driver,Plant And Machine Operators And Assemblers,2320.0,2547.0,50-59
+82132,Mechanical products quality checker/tester,Plant And Machine Operators And Assemblers,2827.0,3944.0,50-59
+81251,Metalworking machine setter-operator,Plant And Machine Operators And Assemblers,2242.0,2894.0,50-59
+83211,Motorcycle delivery worker,Plant And Machine Operators And Assemblers,2040.0,2250.0,50-59
+81000,Stationary plant/machine supervisor/general foreman,Plant And Machine Operators And Assemblers,3920.0,4366.0,50-59
+82000,Supervisor/General foreman of assemblers/quality checkers,Plant And Machine Operators And Assemblers,3426.0,3551.0,50-59
+83322,Trailer-truck driver,Plant And Machine Operators And Assemblers,2397.0,3336.0,50-59
+83110,Train operator,Plant And Machine Operators And Assemblers,2898.0,3425.0,50-59
+83223,Van driver,Plant And Machine Operators And Assemblers,2230.0,2400.0,50-59
+83324,Waste truck driver,Plant And Machine Operators And Assemblers,2830.0,4558.0,50-59
+96256,Bus attendant,"Cleaners, Labourers And Related Workers",1576.0,1600.0,50-59
+96254,Car park attendant,"Cleaners, Labourers And Related Workers",1355.0,1600.0,50-59
+93100,Civil engineering/Building construction labourer,"Cleaners, Labourers And Related Workers",1600.0,1600.0,50-59
+91000,Cleaning supervisor,"Cleaners, Labourers And Related Workers",2203.0,2320.0,50-59
+91153,Dishwasher,"Cleaners, Labourers And Related Workers",1800.0,2010.0,50-59
+94103,Fast food preparer,"Cleaners, Labourers And Related Workers",1980.0,2404.0,50-59
+91151,Food and beverage establishment general cleaner,"Cleaners, Labourers And Related Workers",1600.0,1600.0,50-59
+94102,Food/Drink stall assistant,"Cleaners, Labourers And Related Workers",1649.0,1750.0,50-59
+96101,General waste collection/recycling/material recovery worker,"Cleaners, Labourers And Related Workers",2489.0,2977.0,50-59
+93201,Hand packer,"Cleaners, Labourers And Related Workers",1736.0,1892.0,50-59
+96253,Hospital/Clinic attendant,"Cleaners, Labourers And Related Workers",1539.0,1944.0,50-59
+91122,Hotel cleaner,"Cleaners, Labourers And Related Workers",2100.0,2258.0,50-59
+91121,Housekeeping/Linen room attendant,"Cleaners, Labourers And Related Workers",2086.0,2195.0,50-59
+94101,Kitchen assistant,"Cleaners, Labourers And Related Workers",1750.0,1883.0,50-59
+92142,Landscape worker,"Cleaners, Labourers And Related Workers",1879.0,1900.0,50-59
+93336,Mover,"Cleaners, Labourers And Related Workers",2156.0,2200.0,50-59
+96293,Odd job person,"Cleaners, Labourers And Related Workers",1600.0,1700.0,50-59
+91131,Office/Commercial/Industrial establishment indoor cleaner,"Cleaners, Labourers And Related Workers",1840.0,1910.0,50-59
+91133,Office/Commercial/Industrial establishment multi-skilled cleaner cum machine operator,"Cleaners, Labourers And Related Workers",2162.0,2286.0,50-59
+91132,Office/Commercial/Industrial establishment outdoor cleaner,"Cleaners, Labourers And Related Workers",2060.0,2216.0,50-59
+96251,Office/Library attendant,"Cleaners, Labourers And Related Workers",2932.0,3120.0,50-59
+91161,Residential/Open areas general cleaner,"Cleaners, Labourers And Related Workers",1843.0,1910.0,50-59
+91152,Table-top cleaner,"Cleaners, Labourers And Related Workers",1800.0,1876.0,50-59
+94104,"Tea server/steward (excluding bartender, barista and food/drink stall assistant)","Cleaners, Labourers And Related Workers",1733.0,1780.0,50-59
+93335,Vehicle attendant,"Cleaners, Labourers And Related Workers",1800.0,2200.0,50-59
+93334,Warehouse worker,"Cleaners, Labourers And Related Workers",2411.0,2580.0,50-59
