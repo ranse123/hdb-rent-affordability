@@ -93,7 +93,7 @@ It opens at `http://localhost:8501`. In the sidebar you can:
 Tabs: **Towns** (ranking), **Map** (every rented block, coloured by rent or MRT distance), **Trends**, **Who can afford it**,
 **MRT effect**, **Private condos**, **Method & data**.
 
-The map tab needs an internet connection for the background map tiles.
+The map tab works offline in its default **Simple** view; the optional **Street map** background needs internet.
 
 ### Troubleshooting
 
@@ -129,6 +129,10 @@ Or switch the terminal to **Command Prompt** (the `+ ˅` dropdown in the termina
 **`FileNotFoundError` in a notebook**
 - Run the notebooks in order (01 → 02 → 03), since each one uses the files the previous one saved. The notebooks check for this and tell you which file is missing.
 - Make sure the raw files in `data/raw/` keep the same names as listed in notebook 01.
+
+**The map tab is blank (grey box, no dots)**
+- The map has two backgrounds. **Simple** (the default) draws the blocks and MRT stations without any map tiles, so it works offline and on any network.
+- **Street map** loads OpenStreetMap tiles and needs WebGL. If it stays blank, the network (e.g. school or office Wi-Fi) is blocking the tiles, or the browser has hardware acceleration turned off. Switch back to Simple, or try Chrome with hardware acceleration on.
 
 **The dashboard says "Dashboard data not found"**
 - Run `03_analysis.ipynb` once. It creates the tables in `data/clean/dashboard/` that the app reads.

@@ -35,6 +35,7 @@ def load():
         "monthly": pd.read_csv(DASH / "monthly_trend.csv", parse_dates=["month"]),
         "index": pd.read_csv(DASH / "rent_vs_income_index.csv"),
         "mrt": pd.read_csv(DASH / "mrt_premium.csv"),
+        "exits": pd.read_csv(DATA / "mrt_exits.csv"),
         "blocks": pd.read_csv(DASH / "block_map.csv", dtype={"block": str}),
         "district": pd.read_csv(DASH / "private_district.csv"),
         "projects": pd.read_csv(DASH / "private_projects.csv"),
@@ -156,37 +157,90 @@ with tabs[0]:
                  hide_index=True, width="stretch")
 
 # ------------------------------------------------------------------ tab 2: map
+# One point per MRT/LRT station (average of its exits), used as landmarks on the map
+def mrt_stations(exits):
+    stn = exits.groupby("station", as_index=False)[["latitude", "longitude"]].mean()
+    stn["label"] = stn["station"].str.replace(" MRT", "").str.replace(" LRT", "")
+    return stn
+
+
 with tabs[1]:
     st.subheader("Rented HDB blocks (latest 12 months)")
     b = d["blocks"].dropna(subset=["latitude"]).copy()
-    c1, c2, c3 = st.columns([2, 2, 1])
+    c1, c2, c3, c4 = st.columns([2, 2, 2, 1])
     towns = ["All towns"] + sorted(b["town"].str.title().unique())
     pick_town = c1.selectbox("Town", towns)
     colour_by = c2.radio("Colour blocks by", ["Estimated room rent", "Distance to MRT"], horizontal=True)
-    only_ok = c3.checkbox("Only rooms within budget")
+    background = c3.radio("Background", ["Simple (works offline)", "Street map (needs internet)"], horizontal=True,
+                          help="The street map loads OpenStreetMap tiles. If it stays blank, your network or browser "
+                               "is blocking the tiles or WebGL, so use the simple view.")
+    only_ok = c4.checkbox("Only rooms within budget")
     if pick_town != "All towns":
         b = b[b["town"].str.title() == pick_town]
     if only_ok:
         b = b[b["median_room_rent"] <= budget]
+
     if b.empty:
         st.info("No blocks match these filters. Try another town or untick the budget filter.")
     else:
         col = "median_room_rent" if colour_by == "Estimated room rent" else "mrt_dist_m"
-        fig = px.scatter_map(
-            b, lat="latitude", lon="longitude", color=col, color_continuous_scale="Blues",
-            hover_name=b["block"] + " " + b["street_name"].str.title(),
-            hover_data={"town": True, "median_rent": ":,.0f", "median_room_rent": ":,.0f", "main_flat_type": True,
-                        "nearest_mrt": True, "mrt_dist_m": ":,.0f", "rentals": True,
-                        "latitude": False, "longitude": False},
-            labels={"median_room_rent": "Room rent ($)", "median_rent": "Flat rent ($)", "mrt_dist_m": "To MRT (m)",
-                    "main_flat_type": "Most rented type", "nearest_mrt": "Nearest MRT"},
-            zoom=10.3 if pick_town == "All towns" else 13, height=620, map_style="carto-positron",
-        )
-        fig.update_traces(marker=dict(size=7, opacity=0.8))
-        fig.update_layout(margin=dict(l=0, r=0, t=0, b=0))
+        col_label = "Room rent ($)" if col == "median_room_rent" else "To MRT (m)"
+        b["label"] = b["block"] + " " + b["street_name"].str.title()
+        hover = ("<b>%{customdata[0]}</b><br>%{customdata[1]}<br>Flat rent: $%{customdata[2]:,.0f}"
+                 "<br>Room rent (est.): $%{customdata[3]:,.0f}<br>Most rented: %{customdata[4]}"
+                 "<br>Nearest MRT: %{customdata[5]} (%{customdata[6]:,.0f} m)<br>Rentals: %{customdata[7]}<extra></extra>")
+        custom = b[["label", "town", "median_rent", "median_room_rent", "main_flat_type",
+                    "nearest_mrt", "mrt_dist_m", "rentals"]].assign(town=lambda x: x["town"].str.title()).values
+        # 'Blues' starts at almost white, so skip the palest part so every block stays visible
+        scale = [[0, "#9ecae1"], [0.5, "#3182bd"], [1, "#08306b"]]
+
+        # MRT stations inside the area being shown (with a small margin)
+        stn = mrt_stations(d["exits"])
+        pad = 0.01
+        stn = stn[stn["latitude"].between(b["latitude"].min() - pad, b["latitude"].max() + pad)
+                  & stn["longitude"].between(b["longitude"].min() - pad, b["longitude"].max() + pad)]
+        show_names = pick_town != "All towns"
+
+        if background.startswith("Simple"):
+            # plain SVG scatter: no map tiles and no WebGL, so it renders on any laptop / network
+            fig = go.Figure()
+            fig.add_trace(go.Scatter(
+                x=b["longitude"], y=b["latitude"], mode="markers", name="HDB block",
+                marker=dict(size=8 if show_names else 5, color=b[col], colorscale=scale, opacity=0.85,
+                            line=dict(width=0.5, color="white"), colorbar=dict(title=col_label)),
+                customdata=custom, hovertemplate=hover,
+            ))
+            fig.add_trace(go.Scatter(
+                x=stn["longitude"], y=stn["latitude"], mode="markers+text" if show_names else "markers",
+                name="MRT / LRT station", text=stn["label"], textposition="top center",
+                textfont=dict(size=11, color="#333"),
+                marker=dict(symbol="diamond", size=11 if show_names else 6, color=ORANGE, line=dict(width=1, color="white")),
+                hovertemplate="%{text}<extra></extra>",
+            ))
+            fig.update_xaxes(visible=False)
+            # 1 degree of longitude ~ 1 degree of latitude this close to the equator, so lock the aspect ratio
+            fig.update_yaxes(visible=False, scaleanchor="x", scaleratio=1)
+            fig.update_layout(height=620, margin=dict(l=0, r=0, t=10, b=0), plot_bgcolor="#f4f6f8",
+                              legend=dict(orientation="h", y=1.02, x=0), showlegend=True)
+        else:
+            fig = go.Figure()
+            fig.add_trace(go.Scattermap(
+                lat=b["latitude"], lon=b["longitude"], mode="markers", name="HDB block",
+                marker=dict(size=8, color=b[col], colorscale=scale, opacity=0.85, colorbar=dict(title=col_label)),
+                customdata=custom, hovertemplate=hover,
+            ))
+            fig.add_trace(go.Scattermap(
+                lat=stn["latitude"], lon=stn["longitude"], mode="markers", name="MRT / LRT station",
+                text=stn["label"], marker=dict(size=12, color=ORANGE), hovertemplate="%{text}<extra></extra>",
+            ))
+            fig.update_layout(
+                map=dict(style="open-street-map", zoom=10.3 if pick_town == "All towns" else 13.5,
+                         center=dict(lat=b["latitude"].mean(), lon=b["longitude"].mean())),
+                height=620, margin=dict(l=0, r=0, t=10, b=0), legend=dict(orientation="h", y=1.02, x=0),
+            )
         st.plotly_chart(fig, width="stretch")
-        st.caption(f"{len(b):,} blocks shown. Block positions come from the NUS HDB3D dataset; "
-                   "new blocks are placed at the nearest block on the same street (see notebook 02).")
+        st.caption(f"{len(b):,} blocks shown (orange diamonds = MRT/LRT stations). Block positions come from the "
+                   "NUS HDB3D dataset; new blocks are placed at the nearest block on the same street (see notebook 02).")
 
 # ------------------------------------------------------------------ tab 3: trends
 with tabs[2]:
@@ -293,5 +347,5 @@ with tabs[6]:
 whole-flat rentals approved by HDB; MOM medians are per occupation and not weighted by headcount; private unit sizes are assumed.
 
 **Data:** HDB and LTA datasets via data.gov.sg (Singapore Open Data Licence), URA, MOM, SingStat, NUS Urban Analytics Lab HDB3D.
-See `docs/dataset_declaration.md` for links and access dates.
+See our dataset declaration for links, access dates and licences.
 """)
